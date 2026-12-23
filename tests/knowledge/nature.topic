@@ -1,0 +1,29 @@
+# nature.topic
+topic: nature
+version: 1
+about: Animals
+
+[kinds]
+animal: animals
+
+[entity blue_whales]
+name: blue whales
+alias: blue whales | blue whale | the blue whale
+kind: animal
+num: pl
+is: marine mammals | are the largest animals known to have lived
+fact length: length | 25 | m | approx
+fact lifespan: lifespan | 80 | years | approx
+fact weight: weight | up to 150 | tonnes | exact
+place habitat: in every ocean except the Arctic
+say analogy child: The heart of a blue whale is roughly the size of a small car.
+say: [SUBJECT] feed mostly on tiny animals called krill.
+
+[entity cheetahs]
+name: cheetahs
+alias: cheetahs | the cheetah | cheetah
+kind: animal
+num: pl
+is: big cats | are the fastest land animals
+fact speed: speed | up to 100 | km/h | exact
+place habitat: in Africa and a small part of Iran

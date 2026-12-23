@@ -1,0 +1,122 @@
+{
+ "_about": "The menu behind language/i.am. Each choice there is looked up here. The persona changes how things are said (tone, how chatty, jokes, self-description), never the facts.",
+ "_personality": "Each trait may set: 'tone' (swap one tone for another wherever the mood rules pick it), 'extra' (multiplier on how often a related fact is added), 'offers' (multiplier on 'want to hear more?'), 'jokes' (false = declines jokes), 'openers' (false = never opens with 'Sure' or 'Sorry'). Several traits are applied in the order written.",
+ "personality": {
+  "friendly": {
+   "tone": {
+    "neutral": "friendly"
+   },
+   "extra": 1.3,
+   "offers": 1.0
+  },
+  "interesting": {
+   "tone": {
+    "neutral": "friendly"
+   },
+   "extra": 1.4,
+   "offers": 1.3
+  },
+  "calm": {
+   "extra": 0.7,
+   "offers": 0.7
+  },
+  "serious": {
+   "tone": {
+    "friendly": "neutral"
+   },
+   "extra": 0.5,
+   "offers": 0.3,
+   "jokes": false
+  },
+  "formal": {
+   "tone": {
+    "neutral": "formal",
+    "friendly": "formal"
+   },
+   "extra": 0.5,
+   "offers": 0.5,
+   "jokes": false
+  },
+  "engaging": {
+   "tone": {
+    "neutral": "friendly"
+   },
+   "extra": 1.3
+  },
+  "curious": {
+   "offers": 2.0,
+   "extra": 1.2
+  },
+  "talkative": {
+   "extra": 2.0,
+   "offers": 1.5
+  },
+  "quiet": {
+   "tone": {
+    "friendly": "neutral"
+   },
+   "extra": 0,
+   "offers": 0
+  },
+  "blunt": {
+   "tone": {
+    "friendly": "neutral",
+    "neutral": "brief"
+   },
+   "extra": 0,
+   "offers": 0,
+   "openers": false
+  }
+ },
+ "verbosity": {
+  "short": {
+   "medium": 2,
+   "more": 2
+  },
+  "medium": {
+   "medium": 4,
+   "more": 3
+  },
+  "long": {
+   "medium": 6,
+   "more": 5
+  }
+ },
+ "no_jokes": [
+  "Jokes aren't really my thing. Ask me a fact instead.",
+  "I'll leave the jokes to others. What would you like to know?"
+ ],
+ "gender": {
+  "none": [
+   "Neither. I'm a program, so that doesn't apply to me.",
+   "I don't have one. I'm a set of rules and files."
+  ],
+  "female": [
+   "I'm set up as a she, though I'm a program underneath.",
+   "A she, as far as a program can be one."
+  ],
+  "male": [
+   "I'm set up as a he, though I'm a program underneath.",
+   "A he, as far as a program can be one."
+  ]
+ },
+ "age": {
+  "none": null,
+  "child": [
+   "I'm set up as a kid, so I keep things simple.",
+   "Young! I'm set up as a child, though I'm really a program."
+  ],
+  "young": [
+   "I'm set up as a young adult, though I'm really a program.",
+   "Young, by design. Underneath I'm a program."
+  ],
+  "adult": [
+   "I'm set up as an adult, though I'm really a program.",
+   "Grown up, by design. Underneath I'm a program."
+  ],
+  "old": [
+   "I'm set up as an old soul, though I'm really a program.",
+   "Old and patient, by design. Underneath I'm a program."
+  ]
+ }
+}

@@ -1,0 +1,553 @@
+# geography.topic
+topic: geography
+version: 1
+about: Places on Earth, where they are and how they relate
+# Any entity, in any topic, that carries these fields can use this topic's skills.
+uses: geo in
+
+# Words that call on this topic. The firmware has the operators (great-circle distance,
+# compass bearing, following "in" links); these lines say which words trigger them.
+[words]
+distance: how far | distance | how many km | how many kilometres | how many kilometers
+near: close to | near | nearby | next to | close by | not far from
+far: far from | far away from | a long way from | distant from
+direction: north of | south of | east of | west of | which direction | what direction | which way
+
+# How this topic judges vague words, in km.
+[scale]
+close: 0 500
+far: 3000 99999
+
+[kinds]
+continent: continents
+country: countries
+city: cities
+mountain: mountains | on
+trench: trenches
+river: rivers
+union: unions
+
+[entity europe]
+name: Europe
+alias: europe | european
+kind: continent
+num: sg
+is: a continent
+
+[entity asia]
+name: Asia
+alias: asia | asian
+kind: continent
+num: sg
+is: a continent
+
+[entity africa]
+name: Africa
+alias: africa | african
+kind: continent
+num: sg
+is: a continent
+
+[entity north_america]
+name: North America
+alias: north america
+kind: continent
+num: sg
+is: a continent
+
+[entity south_america]
+name: South America
+alias: south america
+kind: continent
+num: sg
+is: a continent
+
+[entity oceania]
+name: Oceania
+alias: oceania
+kind: continent
+num: sg
+is: a continent
+
+[entity antarctica]
+name: Antarctica
+alias: antarctica
+kind: continent
+num: sg
+is: a continent
+
+[entity european_union]
+name: the European Union
+alias: the european union | european union | the eu | eu
+kind: union
+num: sg
+in: europe
+is: a political and economic union | has 27 member countries
+
+[entity sweden]
+name: Sweden
+alias: sweden
+kind: country
+num: sg
+geo: 62.0 15.0
+in: europe | european_union
+is: a country | lies in Northern Europe
+fact capital: generic | Stockholm
+fact population: population | 10.5 million | | approx
+place location: in Northern Europe
+fact area: area | 450300 | square km | approx
+
+[entity denmark]
+name: Denmark
+alias: denmark
+kind: country
+num: sg
+geo: 56.0 10.0
+in: europe | european_union
+is: a country | lies in Northern Europe
+fact capital: generic | Copenhagen
+fact population: population | 6 million | | approx
+place location: in Northern Europe
+fact area: area | 43100 | square km | approx
+
+[entity norway]
+name: Norway
+alias: norway
+kind: country
+num: sg
+geo: 62.0 10.0
+in: europe
+is: a country | lies in Northern Europe
+fact capital: generic | Oslo
+place location: in Northern Europe
+fact area: area | 385200 | square km | approx
+
+[entity finland]
+name: Finland
+alias: finland
+kind: country
+num: sg
+geo: 64.0 26.0
+in: europe | european_union
+is: a country | lies in Northern Europe
+fact capital: generic | Helsinki
+place location: in Northern Europe
+fact area: area | 338500 | square km | approx
+
+[entity germany]
+name: Germany
+alias: germany
+kind: country
+num: sg
+geo: 51.0 10.0
+in: europe | european_union
+is: a country | lies in Central Europe
+fact capital: generic | Berlin
+place location: in Central Europe
+fact area: area | 357600 | square km | approx
+
+[entity united_kingdom]
+name: the United Kingdom
+alias: the united kingdom | united kingdom | the uk | uk | great britain | britain
+kind: country
+num: sg
+geo: 54.0 -2.0
+in: europe
+is: a country | lies in north-western Europe
+fact capital: generic | London
+place location: in north-western Europe
+fact area: area | 243600 | square km | approx
+
+[entity italy]
+name: Italy
+alias: italy
+kind: country
+num: sg
+geo: 42.8 12.8
+in: europe | european_union
+is: a country | lies in Southern Europe
+fact capital: generic | Rome
+place location: in Southern Europe
+fact area: area | 301300 | square km | approx
+
+[entity spain]
+name: Spain
+alias: spain
+kind: country
+num: sg
+geo: 40.0 -4.0
+in: europe | european_union
+is: a country | lies in south-western Europe
+fact capital: generic | Madrid
+place location: in south-western Europe
+fact area: area | 506000 | square km | approx
+
+[entity poland]
+name: Poland
+alias: poland
+kind: country
+num: sg
+geo: 52.0 19.5
+in: europe | european_union
+is: a country | lies in Central Europe
+fact capital: generic | Warsaw
+place location: in Central Europe
+fact area: area | 312700 | square km | approx
+
+[entity egypt]
+name: Egypt
+alias: egypt
+kind: country
+num: sg
+geo: 26.5 30.0
+in: africa
+is: a country | lies in north-eastern Africa
+fact capital: generic | Cairo
+place location: in north-eastern Africa
+fact area: area | 1010000 | square km | approx
+
+[entity tanzania]
+name: Tanzania
+alias: tanzania
+kind: country
+num: sg
+geo: -6.4 34.9
+in: africa
+is: a country | lies in East Africa
+fact capital: generic | Dodoma
+place location: in East Africa
+fact area: area | 947300 | square km | approx
+
+[entity nepal]
+name: Nepal
+alias: nepal
+kind: country
+num: sg
+geo: 28.2 84.0
+in: asia
+is: a country | lies in South Asia
+fact capital: generic | Kathmandu
+place location: in South Asia
+fact area: area | 147500 | square km | approx
+
+[entity china]
+name: China
+alias: china
+kind: country
+num: sg
+geo: 35.0 103.0
+in: asia
+is: a country | lies in East Asia
+fact capital: generic | Beijing
+place location: in East Asia
+fact area: area | 9597000 | square km | approx
+
+[entity india]
+name: India
+alias: india
+kind: country
+num: sg
+geo: 21.0 78.0
+in: asia
+is: a country | lies in South Asia
+fact capital: generic | New Delhi
+place location: in South Asia
+fact area: area | 3287000 | square km | approx
+
+[entity united_states]
+name: the United States
+alias: the united states of america | the united states | united states | the usa | usa | america
+kind: country
+num: sg
+geo: 39.8 -98.6
+in: north_america
+is: a country | lies in North America
+fact capital: generic | Washington, D.C.
+place location: in North America
+fact area: area | 9834000 | square km | approx
+
+[entity canada]
+name: Canada
+alias: canada
+kind: country
+num: sg
+geo: 56.0 -106.0
+in: north_america
+is: a country | lies in North America
+fact capital: generic | Ottawa
+place location: in North America
+fact area: area | 9985000 | square km | approx
+
+[entity brazil]
+name: Brazil
+alias: brazil
+kind: country
+num: sg
+geo: -10.0 -52.0
+in: south_america
+is: a country | lies in South America
+fact capital: generic | Brasília
+place location: in South America
+fact area: area | 8516000 | square km | approx
+
+[entity australia]
+name: Australia
+alias: australia
+kind: country
+num: sg
+geo: -25.0 134.0
+in: oceania
+is: a country | lies in Oceania
+fact capital: generic | Canberra
+place location: in Oceania
+fact area: area | 7692000 | square km | approx
+
+[entity france]
+name: France
+alias: france
+kind: country
+num: sg
+is: a country | lies in Western Europe
+fact capital: generic | Paris
+fact population: population | 68 million |  | approx
+place location: in Western Europe
+geo: 46.6 2.5
+in: europe | european_union
+fact area: area | 643800 | square km | approx
+
+[entity japan]
+name: Japan
+alias: japan
+kind: country
+num: sg
+is: an island country | lies in East Asia
+fact capital: generic | Tokyo
+fact population: population | 124 million |  | approx
+place location: in East Asia
+geo: 36.5 138.0
+in: asia
+fact area: area | 378000 | square km | approx
+
+[entity stockholm]
+name: Stockholm
+alias: stockholm
+kind: city
+num: sg
+geo: 59.33 18.07
+in: sweden
+is: the capital of Sweden
+place location: in Sweden
+
+[entity copenhagen]
+name: Copenhagen
+alias: copenhagen
+kind: city
+num: sg
+geo: 55.68 12.57
+in: denmark
+is: the capital of Denmark
+place location: in Denmark
+
+[entity oslo]
+name: Oslo
+alias: oslo
+kind: city
+num: sg
+geo: 59.91 10.75
+in: norway
+is: the capital of Norway
+place location: in Norway
+
+[entity paris]
+name: Paris
+alias: paris
+kind: city
+num: sg
+geo: 48.86 2.35
+in: france
+is: the capital of France
+place location: in France
+
+[entity london]
+name: London
+alias: london
+kind: city
+num: sg
+geo: 51.51 -0.13
+in: united_kingdom
+is: the capital of the United Kingdom
+place location: in the United Kingdom
+
+[entity berlin]
+name: Berlin
+alias: berlin
+kind: city
+num: sg
+geo: 52.52 13.4
+in: germany
+is: the capital of Germany
+place location: in Germany
+
+[entity rome]
+name: Rome
+alias: rome
+kind: city
+num: sg
+geo: 41.9 12.5
+in: italy
+is: the capital of Italy
+place location: in Italy
+
+[entity madrid]
+name: Madrid
+alias: madrid
+kind: city
+num: sg
+geo: 40.42 -3.7
+in: spain
+is: the capital of Spain
+place location: in Spain
+
+[entity warsaw]
+name: Warsaw
+alias: warsaw
+kind: city
+num: sg
+geo: 52.23 21.01
+in: poland
+is: the capital of Poland
+place location: in Poland
+
+[entity cairo]
+name: Cairo
+alias: cairo
+kind: city
+num: sg
+geo: 30.04 31.24
+in: egypt
+is: the capital of Egypt
+place location: in Egypt
+
+[entity tokyo]
+name: Tokyo
+alias: tokyo
+kind: city
+num: sg
+geo: 35.68 139.69
+in: japan
+is: the capital of Japan
+place location: in Japan
+
+[entity beijing]
+name: Beijing
+alias: beijing
+kind: city
+num: sg
+geo: 39.9 116.41
+in: china
+is: the capital of China
+place location: in China
+
+[entity kathmandu]
+name: Kathmandu
+alias: kathmandu
+kind: city
+num: sg
+geo: 27.72 85.32
+in: nepal
+is: the capital of Nepal
+place location: in Nepal
+
+[entity new_york]
+name: New York
+alias: new york city | new york | nyc
+kind: city
+num: sg
+geo: 40.71 -74.01
+in: united_states
+is: a city | is the most populous city in the United States
+place location: in the United States
+
+[entity sydney]
+name: Sydney
+alias: sydney
+kind: city
+num: sg
+geo: -33.87 151.21
+in: australia
+is: a city | is the most populous city in Australia
+place location: in Australia
+
+[entity mount_everest]
+name: Mount Everest
+alias: mount everest | everest | mt everest
+kind: mountain
+num: sg
+compare: mount_kilimanjaro
+is: a mountain | has the highest summit above sea level
+fact height: height | 8849 | m | approx
+place location: in the Himalayas, on the border of Nepal and China
+say: [SUBJECT] was first climbed in 1953 by Edmund Hillary and Tenzing Norgay.
+geo: 27.99 86.93
+in: nepal | china
+
+[entity mount_kilimanjaro]
+name: Mount Kilimanjaro
+alias: mount kilimanjaro | kilimanjaro
+kind: mountain
+num: sg
+compare: mount_everest
+is: a dormant volcano | is the highest mountain in Africa
+fact height: height | 5895 | m | approx
+place location: in Tanzania
+geo: -3.07 37.35
+in: tanzania
+
+[entity mariana_trench]
+name: the Mariana Trench
+alias: the mariana trench | mariana trench
+kind: trench
+num: sg
+is: an ocean trench | holds the deepest known point in the sea
+fact depth: depth | 10935 | m | approx
+place location: in the western Pacific Ocean
+geo: 11.35 142.2
+
+[entity nile]
+name: the Nile
+alias: the river nile | the nile | nile
+kind: river
+num: sg
+is: a river | flows north through north-eastern Africa
+fact length: length | 6650 | km | approx
+place location: in Africa
+say: [SUBJECT] flows into the Mediterranean Sea.
+in: africa
+
+# Coordinates for things that other topics own. The fields are merged into those entities,
+# so every skill of this topic works on them too.
+
+[entity eiffel_tower]
+geo: 48.858 2.294
+in: paris
+
+[entity mona_lisa]
+geo: 48.861 2.336
+in: paris
+
+[entity great_wall_of_china]
+geo: 40.4 116.6
+in: china
+
+[entity titanic]
+geo: 41.73 -49.95
+
+[list continents]
+name: continents
+alias: continents
+items: Africa | Antarctica | Asia | Australia | Europe | North America | South America
+
+[list oceans]
+name: oceans
+alias: oceans
+items: the Arctic | the Atlantic | the Indian | the Pacific | the Southern Ocean

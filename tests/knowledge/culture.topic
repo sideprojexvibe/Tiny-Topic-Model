@@ -1,0 +1,50 @@
+# culture.topic
+topic: culture
+version: 1
+about: Buildings, artworks and books
+
+[kinds]
+tower: towers
+structure: structures
+painting: paintings
+book: books
+
+[entity eiffel_tower]
+name: the Eiffel Tower
+alias: the eiffel tower | eiffel tower
+kind: tower
+num: sg
+is: an iron tower | stands in the centre of Paris
+fact height: height | 330 | m | approx
+date built: in 1889
+place location: in Paris
+agent builder: the engineering company of Gustave Eiffel
+say: [SUBJECT] was the tallest structure in the world until 1930.
+
+[entity great_wall_of_china]
+name: the Great Wall of China
+alias: the great wall of china | great wall of china | the great wall | great wall
+kind: structure
+num: sg
+compare: nile
+is: a series of fortifications | stretches across northern China
+fact length: length | 21196 | km | approx
+place location: in northern China
+
+[entity mona_lisa]
+name: the Mona Lisa
+alias: the mona lisa | mona lisa
+kind: painting
+num: sg
+is: a portrait painting | hangs in the Louvre
+place location: in the Louvre in Paris
+agent painter: Leonardo da Vinci
+
+[entity just_so_stories]
+name: the Just So Stories
+alias: the just so stories | just so stories
+kind: book
+num: pl
+is: children's stories | imagine how animals came to be the way they are
+date published: in 1902
+agent author: Rudyard Kipling

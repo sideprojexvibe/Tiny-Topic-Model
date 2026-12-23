@@ -1,0 +1,56 @@
+# science.topic
+topic: science
+version: 1
+about: Inventions, discoveries and materials
+
+[kinds]
+invention: inventions
+medicine: medicines
+element: elements
+compound: compounds
+
+[entity telephone]
+name: the telephone
+alias: the telephone | telephone | the phone
+kind: invention
+num: sg
+is: a device | carries speech over a distance
+date invented: in 1876
+agent inventor: Alexander Graham Bell
+
+[entity world_wide_web]
+name: the World Wide Web
+alias: the world wide web | world wide web | the web | www
+kind: invention
+num: sg
+is: an information system | links documents over the internet
+date invented: in 1989
+agent inventor: Tim Berners-Lee
+
+[entity penicillin]
+name: penicillin
+alias: penicillin
+kind: medicine
+num: sg
+is: an antibiotic | kills many kinds of bacteria
+date discovered: in 1928
+agent discoverer: Alexander Fleming
+
+[entity gold]
+name: gold
+alias: gold
+kind: element
+num: sg
+is: a chemical element | is a soft yellow metal
+fact symbol: generic | Au
+fact density: measured | 19.3 | grams per cubic centimetre | approx
+
+[entity water]
+name: water
+alias: water
+kind: compound
+num: sg
+is: a chemical compound | covers most of Earth's surface
+fact composition: material | hydrogen and oxygen
+fact formula: generic | H2O
+say: [SUBJECT] freezes at 0 °C and boils at 100 °C at sea level.

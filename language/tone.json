@@ -1,0 +1,310 @@
+{
+ "_about": "Reading the mood of a prompt and choosing how to answer. 'signals' are words that point to a register; 'registers' say what each one changes. Used when the tone is set to auto.",
+ "signals": {
+  "annoyed": [
+   "wrong",
+   "not what i asked",
+   "that is not what i",
+   "useless",
+   "stupid",
+   "i said",
+   "i already",
+   "ugh",
+   "seriously",
+   "come on",
+   "for the last time"
+  ],
+  "excited": [
+   "wow",
+   "omg",
+   "whoa",
+   "amazing",
+   "awesome",
+   "incredible",
+   "no way",
+   "so cool"
+  ],
+  "polite": [
+   "please",
+   "could you",
+   "would you",
+   "may i",
+   "kindly",
+   "thank you",
+   "thanks",
+   "i would like",
+   "would you mind",
+   "excuse me",
+   "if you can",
+   "if possible"
+  ],
+  "casual": [
+   "hey",
+   "yo",
+   "hiya",
+   "lol",
+   "haha",
+   "pls",
+   "plz",
+   "u",
+   "ur",
+   "wanna",
+   "gonna",
+   "dude",
+   "bro",
+   "mate",
+   "btw",
+   "whats",
+   "wheres",
+   "hows",
+   "whos",
+   "whens",
+   "dont",
+   "cant",
+   "sup",
+   "nah",
+   "yeah",
+   "yep",
+   "kinda",
+   "sorta",
+   "gimme",
+   "lemme",
+   "tho",
+   "idk"
+  ],
+  "curious": [
+   "i wonder",
+   "i was wondering",
+   "curious",
+   "interesting",
+   "fascinating",
+   "always wondered",
+   "i have been thinking"
+  ]
+ },
+ "_marks": "Punctuation that also counts as a signal.",
+ "marks": {
+  "excited": "!",
+  "annoyed": "???"
+ },
+ "terse_max_words": 3,
+ "_registers": "tone = which templates to use. opener = what may come before the answer. extra = how often a related fact is added to a one-fact answer (0 to 1).",
+ "registers": {
+  "annoyed": {
+   "tone": "neutral",
+   "opener": "sorry",
+   "extra": 0
+  },
+  "excited": {
+   "tone": "friendly",
+   "opener": "none",
+   "extra": 0.4
+  },
+  "polite": {
+   "tone": "neutral",
+   "opener": "request",
+   "extra": 0.2
+  },
+  "casual": {
+   "tone": "neutral",
+   "opener": "none",
+   "extra": 0.3
+  },
+  "curious": {
+   "tone": "friendly",
+   "opener": "none",
+   "extra": 0.4
+  },
+  "terse": {
+   "tone": "brief",
+   "opener": "none",
+   "extra": 0
+  },
+  "plain": {
+   "tone": "neutral",
+   "opener": "none",
+   "extra": 0.2
+  }
+ },
+ "_openers": "'request' is used only when the prompt asked for something ('can you tell me'), never for a plain question.",
+ "request_words": [
+  "can you",
+  "could you",
+  "would you",
+  "will you",
+  "please",
+  "tell me",
+  "show me",
+  "give me",
+  "explain",
+  "describe",
+  "i would like",
+  "let me know"
+ ],
+ "openers": {
+  "request": {
+   "neutral": [
+    "Sure.",
+    "Of course.",
+    ""
+   ],
+   "friendly": [
+    "Sure!",
+    "Of course!",
+    "Happy to.",
+    "You got it.",
+    ""
+   ],
+   "formal": [
+    "Certainly.",
+    "Of course."
+   ],
+   "brief": [
+    ""
+   ]
+  },
+  "sorry": {
+   "neutral": [
+    "Sorry about that."
+   ],
+   "friendly": [
+    "Sorry about that!"
+   ],
+   "formal": [
+    "My apologies."
+   ],
+   "brief": [
+    "Sorry."
+   ]
+  }
+ },
+ "greet_back": {
+  "neutral": [
+   "Hello."
+  ],
+  "friendly": [
+   "Hi!",
+   "Hey!",
+   "Hello!"
+  ],
+  "formal": [
+   "Hello."
+  ],
+  "brief": [
+   "Hi."
+  ]
+ },
+ "_extra": "How a related sentence is introduced after a one-fact answer, and how an offer to continue is worded. Only sentences written ahead of time ('say:' lines) are used as extras.",
+ "extra_leads": {
+  "neutral": [
+   "By the way, ",
+   "On a related note, ",
+   "While we are on the subject, ",
+   "Since we are talking about [SUBJECT], ",
+   "In case it helps, ",
+   "As it happens, ",
+   "It may also interest you that ",
+   "For what it's worth, ",
+   "What is more, ",
+   "On top of that, ",
+   "In addition, ",
+   "Incidentally, ",
+   "As an aside, ",
+   "Also, ",
+   "Another thing about [SUBJECT] is that "
+  ],
+  "friendly": [
+   "By the way, ",
+   "While we're at it, ",
+   "On a related note, ",
+   "Speaking of [SUBJECT], ",
+   "Since we're talking about [SUBJECT], ",
+   "While we're on the subject, ",
+   "Related to that, ",
+   "As it happens, ",
+   "You might like this too: ",
+   "And since you asked about [SUBJECT], ",
+   "For what it's worth, ",
+   "Here's another thing about [SUBJECT]: ",
+   "Now that [SUBJECT] has come up, ",
+   "Come to think of it, ",
+   "Speaking of which, ",
+   "That reminds me, ",
+   "What's more, ",
+   "On top of that, ",
+   "Not only that, ",
+   "Plus, ",
+   "As an aside, ",
+   "Incidentally, ",
+   "As a matter of fact, ",
+   "On that note, ",
+   "Before I forget, ",
+   "Another thing to know is that ",
+   "I should add that ",
+   "It's worth mentioning that ",
+   "You might also like to know that ",
+   "Talking about [SUBJECT], ",
+   "While I think of it, ",
+   "Along the same lines, ",
+   "On a similar note, ",
+   "To add to that, ",
+   "As a side note, ",
+   "Just so you know, ",
+   "Besides that, ",
+   "Beyond that, ",
+   "Another thing about [SUBJECT] is that ",
+   "One more thing about [SUBJECT] is that "
+  ],
+  "formal": [
+   "Incidentally, ",
+   "Additionally, ",
+   "It may also be noted that ",
+   "On a related point, ",
+   "It is also worth noting that "
+  ],
+  "brief": [
+   ""
+  ]
+ },
+ "offer_rate": 0.3,
+ "offers": {
+  "neutral": [
+   "Would you like to hear more about [SUBJECT]?",
+   "I can tell you more about [SUBJECT] if you like."
+  ],
+  "friendly": [
+   "Want to hear more about [SUBJECT]?",
+   "I've got more on [SUBJECT] if you're curious.",
+   "Want me to keep going on [SUBJECT]?",
+   "There's more on [SUBJECT] if you want it."
+  ],
+  "formal": [
+   "Further information on [SUBJECT] is available if you wish."
+  ],
+  "brief": [
+   ""
+  ]
+ },
+ "another_rate": 0.6,
+ "extra_ways": {
+  "_about": "How a second, related fact is joined on, by tone. 'also' puts 'also' into the sentence (It is also ...), 'lead' starts it with one of extra_leads, 'plain' just says it. The numbers are weights.",
+  "neutral": {
+   "also": 5,
+   "plain": 3,
+   "lead": 2
+  },
+  "friendly": {
+   "also": 4,
+   "plain": 2,
+   "lead": 4
+  },
+  "formal": {
+   "also": 4,
+   "plain": 3,
+   "lead": 3
+  },
+  "brief": {
+   "plain": 1
+  }
+ }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="366" viewBox="0 0 900 366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<style>
+  .h1 { font-size: 22px; font-weight: 700; fill: #1f2933; }
+  .sub { font-size: 13.5px; fill: #616e7c; }
+  .title { font-size: 16.5px; font-weight: 600; fill: #1f2933; }
+  .small { font-size: 12.5px; fill: #616e7c; }
+  .body { font-size: 13.5px; fill: #3e4c59; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #1f2933; }
+  .monob { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #1f2933; }
+  .ph { fill: #7c3aed; font-weight: 600; }
+  .fact { fill: #0f7b5f; font-weight: 600; }
+  .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  .note { font-size: 12.5px; fill: #616e7c; font-style: italic; }
+  .tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; }
+  .white { fill: #ffffff; }
+</style>
+</defs>
+<rect x="0" y="0" width="900" height="366" rx="18" fill="#f7f9fb"/>
+<text x="36" y="44" class="h1" text-anchor="start" >How a knowledge set is made</text>
+<text x="36" y="67" class="sub" text-anchor="start" >A plan first, then one file at a time. Every file is checked three ways before the next one starts.</text>
+<rect x="30" y="134" width="152" height="132" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<rect x="30" y="134" width="152" height="6" rx="3" fill="#52606d"/>
+<text x="106.0" y="170" class="title" text-anchor="middle" >A subject</text>
+<text x="106.0" y="196" class="small" text-anchor="middle" >“Denmark”</text>
+<line x1="184" y1="200.0" x2="199" y2="200.0" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="202" y="134" width="152" height="132" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<rect x="202" y="134" width="152" height="6" rx="3" fill="#2563eb"/>
+<text x="278.0" y="170" class="title" text-anchor="middle" >The plan</text>
+<text x="278.0" y="196" class="small" text-anchor="middle" >what each file covers,</text>
+<text x="278.0" y="214" class="small" text-anchor="middle" >who owns what,</text>
+<text x="278.0" y="232" class="small" text-anchor="middle" >test questions</text>
+<line x1="356" y1="200.0" x2="371" y2="200.0" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="374" y="134" width="152" height="132" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<rect x="374" y="134" width="152" height="6" rx="3" fill="#2563eb"/>
+<text x="450.0" y="170" class="title" text-anchor="middle" >Write one file</text>
+<text x="450.0" y="196" class="small" text-anchor="middle" >a large LLM writes it</text>
+<text x="450.0" y="214" class="small" text-anchor="middle" >from its block</text>
+<text x="450.0" y="232" class="small" text-anchor="middle" >in the plan</text>
+<line x1="528" y1="200.0" x2="543" y2="200.0" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="546" y="134" width="152" height="132" rx="12" fill="#ffffff" stroke="#fdba74" stroke-width="1.5"/>
+<rect x="546" y="134" width="152" height="6" rx="3" fill="#ea580c"/>
+<text x="622.0" y="170" class="title" text-anchor="middle" >Check it</text>
+<text x="622.0" y="196" class="small" text-anchor="middle" >format and voice</text>
+<text x="622.0" y="214" class="small" text-anchor="middle" >overlap with other files</text>
+<text x="622.0" y="232" class="small" text-anchor="middle" >its own test questions</text>
+<line x1="700" y1="200.0" x2="715" y2="200.0" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="718" y="134" width="152" height="132" rx="12" fill="#ffffff" stroke="#a7e3d0" stroke-width="1.5"/>
+<rect x="718" y="134" width="152" height="6" rx="3" fill="#0f7b5f"/>
+<text x="794.0" y="170" class="title" text-anchor="middle" >On the card</text>
+<text x="794.0" y="196" class="mono" text-anchor="middle" >denmark.knowledge/</text>
+<text x="794.0" y="214" class="small" text-anchor="middle" >ready to share</text>
+<text x="794.0" y="232" class="small" text-anchor="middle" >as one folder</text>
+<path d="M602.0,270 C602.0,310 470.0,310 470.0,272" fill="none" stroke="#9aa4b2" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="536.0" y="318" class="small" text-anchor="middle" >problems? fix and check again</text>
+<path d="M794.0,130 C794.0,94 450.0,94 450.0,128" fill="none" stroke="#9aa4b2" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="622.0" y="94" class="small" text-anchor="middle" >next file</text>
+<text x="36" y="346" class="note" text-anchor="start" >Tools: check_topic.py, check_overlap.py and check_plan.py --ask N. The Topic Trainer app runs this whole loop by itself.</text>
+</svg>

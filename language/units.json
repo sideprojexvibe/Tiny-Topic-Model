@@ -1,0 +1,251 @@
+{
+  "_about": "How measurements are shown. Facts are stored in metric. 'show' is the metric wording; 'to' is the imperial unit, 'one' its singular, 'factor' what to multiply by. Temperature uses 'offset'. 'same' lists other spellings of the same unit, so facts from different sources still compare. Changed with /unit metric or /unit imperial, or 'units:' in i.am. 'kind' says what is measured, and 'heard' lists the imperial names a user may type, so 'and in square miles' or 'what is that in feet' can be answered whichever system is switched on.",
+  "units": {
+    "mm": {
+      "show": "mm",
+      "to": "inches",
+      "one": "inch",
+      "factor": 0.0393701,
+      "same": [
+        "millimeter",
+        "millimeters",
+        "millimetre",
+        "millimetres"
+      ],
+      "kind": "length",
+      "heard": [
+        "inches",
+        "inch",
+        "in"
+      ]
+    },
+    "cm": {
+      "show": "cm",
+      "to": "inches",
+      "one": "inch",
+      "factor": 0.393701,
+      "same": [
+        "centimeter",
+        "centimeters",
+        "centimetre",
+        "centimetres"
+      ],
+      "kind": "length",
+      "heard": [
+        "inches",
+        "inch"
+      ]
+    },
+    "m": {
+      "show": "m",
+      "to": "ft",
+      "one": "ft",
+      "factor": 3.28084,
+      "same": [
+        "meter",
+        "meters",
+        "metre",
+        "metres"
+      ],
+      "kind": "length",
+      "heard": [
+        "feet",
+        "foot",
+        "ft",
+        "yards"
+      ]
+    },
+    "km": {
+      "show": "km",
+      "to": "miles",
+      "one": "mile",
+      "factor": 0.621371,
+      "same": [
+        "kilometer",
+        "kilometers",
+        "kilometre",
+        "kilometres"
+      ],
+      "kind": "length",
+      "heard": [
+        "miles",
+        "mile",
+        "mi"
+      ]
+    },
+    "m2": {
+      "show": "square meters",
+      "to": "square feet",
+      "one": "square foot",
+      "factor": 10.7639,
+      "same": [
+        "square m",
+        "sq m",
+        "m²",
+        "square meters",
+        "square metres"
+      ],
+      "kind": "area",
+      "heard": [
+        "square feet",
+        "square foot",
+        "sq ft"
+      ]
+    },
+    "km2": {
+      "show": "square kilometers",
+      "to": "square miles",
+      "one": "square mile",
+      "factor": 0.386102,
+      "same": [
+        "square km",
+        "sq km",
+        "km²",
+        "square kilometers",
+        "square kilometres"
+      ],
+      "kind": "area",
+      "heard": [
+        "square miles",
+        "square mile",
+        "sq mi",
+        "sq miles"
+      ]
+    },
+    "ha": {
+      "show": "hectares",
+      "to": "acres",
+      "one": "acre",
+      "factor": 2.47105,
+      "same": [
+        "hectare",
+        "hectares"
+      ],
+      "kind": "area",
+      "heard": [
+        "acres",
+        "acre"
+      ]
+    },
+    "g": {
+      "show": "g",
+      "to": "ounces",
+      "one": "ounce",
+      "factor": 0.035274,
+      "same": [
+        "gram",
+        "grams"
+      ],
+      "kind": "weight",
+      "heard": [
+        "ounces",
+        "ounce",
+        "oz"
+      ]
+    },
+    "kg": {
+      "show": "kg",
+      "to": "pounds",
+      "one": "pound",
+      "factor": 2.20462,
+      "same": [
+        "kilogram",
+        "kilograms",
+        "kilo",
+        "kilos"
+      ],
+      "kind": "weight",
+      "heard": [
+        "pounds",
+        "pound",
+        "lbs",
+        "lb"
+      ]
+    },
+    "tonnes": {
+      "show": "metric tons",
+      "to": "tons",
+      "one": "ton",
+      "factor": 1.10231,
+      "same": [
+        "tonne",
+        "t",
+        "metric tons",
+        "metric ton"
+      ],
+      "kind": "weight",
+      "heard": [
+        "tons",
+        "ton"
+      ]
+    },
+    "l": {
+      "show": "liters",
+      "to": "gallons",
+      "one": "gallon",
+      "factor": 0.264172,
+      "same": [
+        "liter",
+        "liters",
+        "litre",
+        "litres"
+      ],
+      "kind": "volume",
+      "heard": [
+        "gallons",
+        "gallon"
+      ]
+    },
+    "km/h": {
+      "show": "km/h",
+      "to": "mph",
+      "one": "mph",
+      "factor": 0.621371,
+      "same": [
+        "kph",
+        "kilometers per hour",
+        "kilometres per hour"
+      ],
+      "kind": "speed",
+      "heard": [
+        "mph",
+        "miles per hour",
+        "miles an hour"
+      ]
+    },
+    "m/s": {
+      "show": "m/s",
+      "to": "mph",
+      "one": "mph",
+      "factor": 2.23694,
+      "same": [
+        "meters per second",
+        "metres per second"
+      ],
+      "kind": "speed",
+      "heard": [
+        "mph",
+        "miles per hour"
+      ]
+    },
+    "°C": {
+      "show": "°C",
+      "to": "°F",
+      "one": "°F",
+      "factor": 1.8,
+      "offset": 32,
+      "same": [
+        "c",
+        "celsius",
+        "degrees celsius",
+        "degree celsius"
+      ],
+      "kind": "temperature",
+      "heard": [
+        "fahrenheit",
+        "f",
+        "degrees fahrenheit"
+      ]
+    }
+  }
+}

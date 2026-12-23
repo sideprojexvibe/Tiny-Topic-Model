@@ -1,0 +1,55 @@
+# The general part every knowledge card needs. It holds no facts.
+# Your own topic files sit beside it. Keep this file.
+topic: base
+version: 1
+about: Common kinds of things, and the words and scales for distance questions
+uses: geo in
+
+# Words that call on the distance skills. Any entity with a geo: line can be used.
+[words]
+distance: how far | distance | how many km | how many kilometres | how many kilometers
+near: close to | near | nearby | next to | close by | not far from
+far: far from | far away from | a long way from | distant from
+direction: north of | south of | east of | west of | which direction | what direction | which way
+
+# What counts as close and far, in km.
+[scale]
+close: 0 500
+far: 3000 99999
+
+# Common kinds, so a new topic only has to add its own.
+# "| on" marks things you are on, not in.
+[kinds]
+continent: continents
+country: countries
+region: regions
+city: cities
+town: towns
+village: villages
+island: islands | on
+mountain: mountains | on
+river: rivers
+lake: lakes
+sea: seas
+person: people
+people: peoples
+animal: animals
+plant: plants
+building: buildings
+tower: towers
+bridge: bridges
+museum: museums
+park: parks
+street: streets | on
+language: languages
+dish: dishes
+drink: drinks
+tradition: traditions
+holiday: holidays
+event: events
+company: companies
+book: books
+painting: paintings
+invention: inventions
+war: wars
+ship: ships

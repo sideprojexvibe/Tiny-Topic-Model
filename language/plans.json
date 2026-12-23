@@ -1,0 +1,198 @@
+{
+ "_about": "Answer plans. A recipe is an ordered list of steps; each step fetches one kind of content for the subject. 'link' says how the sentence connects to the one before. Edit freely; prototype.py reads this file at start.",
+ "triggers": {
+  "about": "\\b(tell me (all |everything |more |something |a bit )?about|describe|what do you know about|explain|give me an overview of|overview of|talk about|teach me about)\\b",
+  "compare_detail": "\\b(compare|difference between|differences between|versus|vs)\\b",
+  "more": "(tell me |give me |say )?(some )?more|go on|continue|keep going|what else|anything else|(tell me |give me |say )?(something|anything) (else|interesting|cool|fun|new|more)( about (it|that|them))?|surprise me|another one",
+  "accept": "(yes|yeah|yep|yup|sure thing|sure|ok|okay|alright|please do|go ahead|why not|of course|definitely|absolutely)( (please|pls|plz|thanks|thank you))?",
+  "cancel": [
+   "no",
+   "nope",
+   "never mind",
+   "nevermind",
+   "cancel",
+   "forget it",
+   "nothing",
+   "dont",
+   "do not",
+   "no thanks",
+   "stop"
+  ]
+ },
+ "_hints": "Words in the prompt that set the length or the audience of a planned answer. They are removed like fillers.",
+ "hints": {
+  "short": "\\b(briefly|in short|in brief|short version|quickly)\\b",
+  "long": "\\b(in detail|in depth|everything|long version|in full|all about)\\b",
+  "child": "\\b((for|to) (a |my )?(child|kid|kids|children|(five|5|six|6) year old)|like i am (five|5|a child|a kid)|in simple (terms|words)|simply)\\b"
+ },
+ "hint_phrases": [
+  "briefly",
+  "in short",
+  "in brief",
+  "short version",
+  "quickly",
+  "in detail",
+  "in depth",
+  "long version",
+  "in full",
+  "for a child",
+  "to a child",
+  "to a kid",
+  "to kids",
+  "to children",
+  "to my kid",
+  "to my child",
+  "for my kid",
+  "for my child",
+  "to a five year old",
+  "for a five year old",
+  "for a kid",
+  "for kids",
+  "for children",
+  "like i am five",
+  "like i am 5",
+  "like i am a child",
+  "like i am a kid",
+  "in simple terms",
+  "in simple words",
+  "simply"
+ ],
+ "_lengths": "How many sentences a planned answer gives before stopping. 'more' continues with the rest.",
+ "lengths": {
+  "short": 2,
+  "medium": 4,
+  "long": 99,
+  "more": 3
+ },
+ "recipes": {
+  "about": [
+   {
+    "step": "define",
+    "link": "opening"
+   },
+   {
+    "step": "unit",
+    "kind": "analogy",
+    "link": "addition"
+   },
+   {
+    "step": "prop",
+    "classes": [
+     "size",
+     "height",
+     "length",
+     "depth",
+     "width",
+     "area"
+    ],
+    "max": 1,
+    "ratio": true,
+    "link": "same"
+   },
+   {
+    "step": "prop",
+    "classes": [
+     "distance"
+    ],
+    "max": 1,
+    "link": "addition"
+   },
+   {
+    "step": "born",
+    "link": "time"
+   },
+   {
+    "step": "where",
+    "link": "addition"
+   },
+   {
+    "step": "when",
+    "link": "time"
+   },
+   {
+    "step": "agent",
+    "link": "addition"
+   },
+   {
+    "step": "why",
+    "link": "cause"
+   },
+   {
+    "step": "prop",
+    "classes": [
+     "weight",
+     "speed",
+     "lifespan",
+     "population",
+     "temperature",
+     "age",
+     "measured",
+     "generic",
+     "material",
+     "price",
+     "duration_last",
+     "duration_take"
+    ],
+    "max": 2,
+    "link": "addition"
+   },
+   {
+    "step": "unit",
+    "kind": "extra",
+    "link": "addition"
+   }
+  ]
+ },
+ "_connectives": "Chosen at random for the third sentence onward. An empty string means no connective.",
+ "connectives": {
+  "addition": [
+   "",
+   "",
+   "",
+   "Also, "
+  ],
+  "time": [
+   ""
+  ],
+  "cause": [
+   ""
+  ],
+  "same": [
+   ""
+  ],
+  "opening": [
+   ""
+  ]
+ },
+ "_fractions": "Used to turn a ratio into words when it is within 10 percent of one of these.",
+ "fractions": [
+  [
+   0.1,
+   "a tenth of"
+  ],
+  [
+   0.2,
+   "a fifth of"
+  ],
+  [
+   0.25,
+   "a quarter of"
+  ],
+  [
+   0.333,
+   "a third of"
+  ],
+  [
+   0.5,
+   "half"
+  ],
+  [
+   0.667,
+   "two thirds of"
+  ],
+  [
+   0.75,
+   "three quarters of"
+  ]
+ ]
+}

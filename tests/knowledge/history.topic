@@ -1,0 +1,33 @@
+# history.topic
+topic: history
+version: 1
+about: Events and things of the past
+
+[kinds]
+ship: ships
+war: wars
+
+[entity titanic]
+mood: serious
+name: the Titanic
+alias: the titanic | titanic
+kind: ship
+num: sg
+tense: past
+is: the British ocean liner | sank on its first voyage in 1912
+fact length: length | 269 | m | approx
+date built: between 1909 and 1912
+why sink, sank, sunk: sank | it struck an iceberg in the North Atlantic
+say: [SUBJECT] carried more than 2,200 people on its only voyage.
+
+[entity world_war_ii]
+mood: serious
+name: World War II
+alias: the second world war | second world war | world war ii | world war 2 | world war two | ww2 | wwii
+kind: war
+num: sg
+tense: past
+is: the global war | was fought from 1939 to 1945
+date started: in 1939
+date ended: in 1945
+say: [SUBJECT] involved more than 30 countries.

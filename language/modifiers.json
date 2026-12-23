@@ -1,0 +1,124 @@
+{
+  "order": "opener + (hedge_prefix OR source_prefix) + template + source_closer",
+  "openers": {
+    "applies_to_skills": [
+      "property",
+      "define",
+      "who",
+      "when",
+      "where",
+      "compare",
+      "why",
+      "list",
+      "count",
+      "howto",
+      "combo"
+    ],
+    "neutral": [
+      "",
+      "",
+      "",
+      "",
+      "Sure."
+    ],
+    "friendly": [
+      "",
+      "Good question!",
+      "Sure!",
+      "Happy to help.",
+      "Glad you asked.",
+      "Here you go.",
+      "Of course!"
+    ],
+    "brief": [
+      ""
+    ],
+    "formal": [
+      "",
+      "Certainly.",
+      "Of course."
+    ]
+  },
+  "hedge_prefixes": {
+    "use_when": "conf=low",
+    "applies_to_skills": [
+      "property",
+      "define",
+      "who",
+      "when",
+      "where",
+      "compare",
+      "why",
+      "list",
+      "count",
+      "howto",
+      "combo",
+      "yesno"
+    ],
+    "joins_sentence": true,
+    "neutral": [
+      "As far as I know,",
+      "From what I have,",
+      "If my sources are right,"
+    ],
+    "friendly": [
+      "As far as I know,",
+      "From what I've got,",
+      "If I have this right,"
+    ],
+    "brief": [
+      "I think"
+    ],
+    "formal": [
+      "To the best of my knowledge,",
+      "According to my records,"
+    ]
+  },
+  "source_prefixes": {
+    "use_when": "src=yes",
+    "needs_slot": "SOURCE",
+    "applies_to_skills": [
+      "property",
+      "define",
+      "who",
+      "when",
+      "where",
+      "compare",
+      "why",
+      "list",
+      "count",
+      "howto",
+      "combo"
+    ],
+    "joins_sentence": true,
+    "neutral": [
+      "According to [SOURCE],",
+      "Based on [SOURCE],"
+    ],
+    "friendly": [
+      "According to [SOURCE],",
+      "Going by [SOURCE],"
+    ],
+    "brief": [],
+    "formal": [
+      "As stated in [SOURCE],",
+      "As recorded in [SOURCE],"
+    ]
+  },
+  "source_closers": {
+    "use_when": "src=yes and no source_prefix was used",
+    "needs_slot": "SOURCE",
+    "neutral": [
+      "This comes from [SOURCE]."
+    ],
+    "friendly": [
+      "That's from [SOURCE]."
+    ],
+    "brief": [
+      "Source: [SOURCE]."
+    ],
+    "formal": [
+      "Source: [SOURCE]."
+    ]
+  }
+}

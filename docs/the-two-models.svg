@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<style>
+  .h1 { font-size: 22px; font-weight: 700; fill: #1f2933; }
+  .sub { font-size: 13.5px; fill: #616e7c; }
+  .title { font-size: 16.5px; font-weight: 600; fill: #1f2933; }
+  .small { font-size: 12.5px; fill: #616e7c; }
+  .body { font-size: 13.5px; fill: #3e4c59; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #1f2933; }
+  .monob { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #1f2933; }
+  .ph { fill: #7c3aed; font-weight: 600; }
+  .fact { fill: #0f7b5f; font-weight: 600; }
+  .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  .note { font-size: 12.5px; fill: #616e7c; font-style: italic; }
+  .tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; }
+  .white { fill: #ffffff; }
+</style>
+</defs>
+<rect x="0" y="0" width="900" height="590" rx="18" fill="#f7f9fb"/>
+<text x="36" y="44" class="h1" text-anchor="start" >The two tiny models</text>
+<text x="36" y="67" class="sub" text-anchor="start" >About 2 million parameters each. Neither one ever sees a fact, so they are trained once and work with every set.</text>
+<rect x="30" y="90" width="410" height="318" rx="12" fill="#ffffff" stroke="#bfd3fb" stroke-width="1.5"/>
+<rect x="30" y="90" width="410" height="6" rx="3" fill="#2563eb"/>
+<text x="52" y="128" class="title" text-anchor="start" style="font-size:19px">Reader</text>
+<text x="52" y="149" class="small" text-anchor="start" style="font-size:13.5px">understands messy questions</text>
+<rect x="52" y="166" width="44" height="22" rx="11" fill="#eef2f6"/>
+<text x="74.0" y="181.5" class="tag" text-anchor="middle" fill="#52606d">IN</text>
+<rect x="52" y="194" width="366" height="64" rx="8" fill="#f7f9fb" stroke="#e4e7eb" stroke-width="1"/>
+<text x="66" y="216" class="mono" text-anchor="start" xml:space="preserve">talking about: denmark</text>
+<text x="66" y="238" class="mono" text-anchor="start" xml:space="preserve">wow is it bigger than usa</text>
+<rect x="52" y="270" width="52" height="22" rx="11" fill="#eaf1fe"/>
+<text x="78.0" y="285.5" class="tag" text-anchor="middle" fill="#2563eb">OUT</text>
+<rect x="52" y="298" width="366" height="42" rx="8" fill="#eaf1fe" stroke="#bfd3fb" stroke-width="1"/>
+<text x="66" y="320" class="mono" text-anchor="start" xml:space="preserve">compare  |  area  |  it  |  usa</text>
+<text x="52" y="390" class="note" text-anchor="start" >Unsure or wrong? The rules decide, as they do today.</text>
+<rect x="460" y="90" width="410" height="318" rx="12" fill="#ffffff" stroke="#ddd3fb" stroke-width="1.5"/>
+<rect x="460" y="90" width="410" height="6" rx="3" fill="#7c3aed"/>
+<text x="482" y="128" class="title" text-anchor="start" style="font-size:19px">Polisher</text>
+<text x="482" y="149" class="small" text-anchor="start" style="font-size:13.5px">makes a finished answer sound natural</text>
+<rect x="482" y="166" width="44" height="22" rx="11" fill="#eef2f6"/>
+<text x="504.0" y="181.5" class="tag" text-anchor="middle" fill="#52606d">IN</text>
+<rect x="482" y="194" width="366" height="64" rx="8" fill="#f7f9fb" stroke="#e4e7eb" stroke-width="1"/>
+<text x="496" y="216" class="mono" text-anchor="start" xml:space="preserve"><tspan class="ph">[SUBJECT]</tspan> covers about <tspan class="ph">[X1]</tspan>.</text>
+<text x="496" y="238" class="mono" text-anchor="start" xml:space="preserve">It is <tspan class="ph">[X2]</tspan>.</text>
+<rect x="482" y="270" width="52" height="22" rx="11" fill="#f3efff"/>
+<text x="508.0" y="285.5" class="tag" text-anchor="middle" fill="#7c3aed">OUT</text>
+<rect x="482" y="298" width="366" height="64" rx="8" fill="#f3efff" stroke="#ddd3fb" stroke-width="1"/>
+<text x="496" y="320" class="mono" text-anchor="start" xml:space="preserve">So, <tspan class="ph">[SUBJECT]</tspan> covers about <tspan class="ph">[X1]</tspan>,</text>
+<text x="496" y="342" class="mono" text-anchor="start" xml:space="preserve">and it's also <tspan class="ph">[X2]</tspan>.</text>
+<text x="482" y="390" class="note" text-anchor="start" >Dropped or added anything? The original is used.</text>
+<text x="36" y="446" class="title" text-anchor="start" >How each one is trained</text>
+<rect x="30" y="464" width="152" height="70" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="106.0" y="492" class="title" text-anchor="middle" style="font-size:15px">Examples</text>
+<text x="106.0" y="513" class="small" text-anchor="middle" style="font-size:11.5px">written by a large LLM</text>
+<line x1="184" y1="499" x2="199" y2="499" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="202" y="464" width="152" height="70" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="278.0" y="492" class="title" text-anchor="middle" style="font-size:15px">Checked</text>
+<text x="278.0" y="513" class="small" text-anchor="middle" style="font-size:11.5px">by a tool, line by line</text>
+<line x1="356" y1="499" x2="371" y2="499" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="374" y="464" width="152" height="70" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="450.0" y="492" class="title" text-anchor="middle" style="font-size:15px">Trained</text>
+<text x="450.0" y="513" class="small" text-anchor="middle" style="font-size:11.5px">with llama2.c</text>
+<line x1="528" y1="499" x2="543" y2="499" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="546" y="464" width="152" height="70" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="622.0" y="492" class="title" text-anchor="middle" style="font-size:15px">Scored</text>
+<text x="622.0" y="513" class="small" text-anchor="middle" style="font-size:11.5px">on examples it has not seen</text>
+<line x1="700" y1="499" x2="715" y2="499" stroke="#9aa4b2" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="718" y="464" width="152" height="70" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="794.0" y="492" class="title" text-anchor="middle" style="font-size:15px">Switched on</text>
+<text x="794.0" y="513" class="small" text-anchor="middle" style="font-size:11.5px">only if it helps</text>
+<text x="36" y="566" class="note" text-anchor="start" >Both are in development. An earlier single “writer” model scored about 60% and is being replaced by these two.</text>
+</svg>

@@ -1,0 +1,48 @@
+# people.topic
+topic: people
+version: 1
+about: People worth knowing about
+
+[kinds]
+person: people
+
+[entity marie_curie]
+name: Marie Curie
+alias: marie curie | curie
+kind: person
+num: sg
+tense: past
+pronoun: she
+is: a physicist and chemist
+known: her research on radioactivity
+date birth: on 7 November 1867
+date death: on 4 July 1934
+place birthplace: in Warsaw
+say: [SUBJECT] won Nobel Prizes in both physics and chemistry.
+
+[entity albert_einstein]
+name: Albert Einstein
+alias: albert einstein | einstein
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: a physicist
+known: the theory of relativity
+date birth: on 14 March 1879
+date death: on 18 April 1955
+place birthplace: in Ulm, Germany
+say: [SUBJECT] was awarded the 1921 Nobel Prize in Physics.
+
+[entity leonardo_da_vinci]
+name: Leonardo da Vinci
+alias: leonardo da vinci | da vinci | leonardo
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: an artist and inventor
+known: painting the Mona Lisa
+date birth: on 15 April 1452
+date death: on 2 May 1519
+place birthplace: near Vinci in Italy

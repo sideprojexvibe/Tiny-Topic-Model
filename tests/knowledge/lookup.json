@@ -1,0 +1,148 @@
+{
+  "_about": "Background lookups. When a fact is missing and the device is online, it asks Wikidata, answers, and saves the fact to learned.topic. 'classes' maps a fact class to the Wikidata properties to try, in order.",
+  "endpoint": "https://www.wikidata.org/w/api.php",
+  "user_agent": "topic-model/0.8 (personal hobby project)",
+  "timeout_seconds": 6,
+  "classes": {
+    "size": [
+      "P2386",
+      "P2046"
+    ],
+    "area": [
+      "P2046"
+    ],
+    "height": [
+      "P2048",
+      "P2044"
+    ],
+    "length": [
+      "P2043"
+    ],
+    "width": [
+      "P2049"
+    ],
+    "depth": [
+      "P4511"
+    ],
+    "weight": [
+      "P2067"
+    ],
+    "population": [
+      "P1082"
+    ],
+    "speed": [
+      "P2052"
+    ],
+    "temperature": [
+      "P2076"
+    ]
+  },
+  "names": {
+    "capital": "P36",
+    "population": "P1082",
+    "area": "P2046",
+    "height": "P2048",
+    "length": "P2043",
+    "width": "P2049",
+    "mass": "P2067",
+    "weight": "P2067",
+    "diameter": "P2386",
+    "depth": "P4511",
+    "speed": "P2052"
+  },
+  "properties": {
+    "P2386": [
+      "diameter",
+      "size"
+    ],
+    "P2046": [
+      "area",
+      "area"
+    ],
+    "P2048": [
+      "height",
+      "height"
+    ],
+    "P2044": [
+      "height",
+      "height"
+    ],
+    "P2043": [
+      "length",
+      "length"
+    ],
+    "P2049": [
+      "width",
+      "width"
+    ],
+    "P4511": [
+      "depth",
+      "depth"
+    ],
+    "P2067": [
+      "weight",
+      "weight"
+    ],
+    "P1082": [
+      "population",
+      "population"
+    ],
+    "P2052": [
+      "speed",
+      "speed"
+    ],
+    "P2076": [
+      "temperature",
+      "temperature"
+    ],
+    "P36": [
+      "capital",
+      "generic"
+    ]
+  },
+  "_units": "Wikidata unit names -> the unit wording used in the topic files, so looked-up values can be compared with stored ones.",
+  "units": {
+    "kilometre": "km",
+    "metre": "m",
+    "centimetre": "cm",
+    "millimetre": "mm",
+    "square kilometre": "square km",
+    "square metre": "square m",
+    "kilogram": "kg",
+    "gram": "g",
+    "tonne": "tonnes",
+    "kilometre per hour": "km/h",
+    "metre per second": "m/s",
+    "degree Celsius": "°C",
+    "kelvin": "K",
+    "year": "years"
+  },
+  "_articles": "A Wikidata description has no article. If it starts with one of these words it gets 'the', otherwise 'a' or 'an'.",
+  "the_words": [
+    "first",
+    "second",
+    "third",
+    "fourth",
+    "fifth",
+    "sixth",
+    "seventh",
+    "eighth",
+    "ninth",
+    "tenth",
+    "only",
+    "sole",
+    "main",
+    "capital",
+    "largest",
+    "smallest",
+    "highest",
+    "tallest",
+    "longest",
+    "oldest",
+    "most",
+    "current",
+    "former",
+    "national",
+    "official"
+  ]
+}

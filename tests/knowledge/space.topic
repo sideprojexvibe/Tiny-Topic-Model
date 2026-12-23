@@ -1,0 +1,74 @@
+# space.topic
+topic: space
+version: 1
+about: The Solar System and what is in it
+
+[kinds]
+planet: planets
+moon: moons
+star: stars
+
+[entity sun]
+name: the Sun
+alias: the sun | sun
+kind: star
+num: sg
+compare: earth
+is: a star | sits at the centre of the Solar System
+fact diameter: size | 1392700 | km | approx
+fact distance: distance | 149.6 million | km | approx | to=Earth
+fact age: age | 4.6 billion | years | approx
+fact temperature: temperature | 5500 | °C at the surface | approx
+say analogy child: More than a million Earths could fit inside [SUBJECT].
+say: [SUBJECT] holds about 99.8 percent of the mass of the Solar System.
+
+[entity earth]
+name: Earth
+alias: the earth | earth
+kind: planet
+num: sg
+compare: moon
+is: a planet | orbits the Sun
+fact diameter: size | 12742 | km | approx
+fact age: age | 4.54 billion | years | approx
+
+[entity moon]
+name: the Moon
+alias: the moon | moon
+kind: moon
+num: sg
+compare: earth
+is: a natural satellite | orbits Earth
+fact diameter: size | 3474 | km | approx
+fact distance: distance | 384400 | km | approx | to=Earth
+fact age: age | 4.5 billion | years | approx
+why atmosphere, air: has almost no atmosphere | its gravity is too weak to hold on to gas
+say: [SUBJECT] always shows the same face to Earth.
+say: [SUBJECT] is the main cause of the tides in Earth's oceans.
+
+[entity mars]
+name: Mars
+alias: mars
+kind: planet
+num: sg
+compare: earth
+is: a planet | orbits the Sun
+fact diameter: size | 6779 | km | approx
+why red: looks red | its surface is rich in iron oxide
+say: [SUBJECT] has two small moons, Phobos and Deimos.
+say: [SUBJECT] is home to Olympus Mons, the tallest volcano known in the Solar System.
+
+[entity jupiter]
+name: Jupiter
+alias: jupiter
+kind: planet
+num: sg
+compare: earth
+is: a gas giant planet | is the largest planet in the Solar System
+fact diameter: size | 139820 | km | approx
+say: [SUBJECT] has a storm called the Great Red Spot that is wider than Earth.
+
+[list planets_of_the_solar_system]
+name: planets of the Solar System
+alias: planets of the solar system | planets in the solar system | planets
+items: Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune

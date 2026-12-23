@@ -1,0 +1,651 @@
+{
+  "_about": "Replies to reactions. A reply is picked by the kind of reaction, then narrowed by what was just talked about: a serious subject first, then the kind of fact (distance, age...), then the kind of thing (planet, mountain...), then the general lists by tone. Replies avoid claiming anything the facts might not support. A death date gets the 'loss' replies.",
+  "_how": "'specific_rate' is how often a fact- or kind-specific reply is used when one exists. A reply is not reused until several others have been said.",
+  "specific_rate": 0.6,
+  "remember": 8,
+  "serious_kinds": [
+    "war",
+    "ship",
+    "disaster",
+    "battle"
+  ],
+  "serious": {
+    "surprise": [
+      "It is a sobering piece of history.",
+      "Yes. It is hard to take in.",
+      "It is a heavy fact.",
+      "It was a terrible event, and the numbers show it."
+    ],
+    "approve": [
+      "It is worth knowing about.",
+      "It is an important piece of history.",
+      "I'm glad it was useful, heavy as the subject is."
+    ],
+    "doubt": [
+      "Yes, that is what my records say.",
+      "Sadly, yes. That is what I have on record."
+    ],
+    "laugh": [
+      "It's a serious subject, so I'll stick to the facts.",
+      "I'll keep to the facts on this one."
+    ],
+    "sad": [
+      "It is. Some history is hard to read.",
+      "Yes. It was a great loss.",
+      "It is a sad chapter."
+    ],
+    "bored": [
+      "Understood. Would you like a different subject?"
+    ]
+  },
+  "by_fact": {
+    "distance": {
+      "surprise": [
+        "Hard to picture a distance like that, isn't it?",
+        "Distances like that only mean something next to a comparison.",
+        "It helps to think of it as travel time.",
+        "That figure surprises most people.",
+        "Maps don't really prepare you for numbers like that.",
+        "It's the kind of distance you have to compare with something to feel."
+      ],
+      "approve": [
+        "Distances are fun to compare. Try asking how far two places are from each other.",
+        "Glad that was useful. I can work out distances between any two places I know."
+      ]
+    },
+    "size": {
+      "surprise": [
+        "Sizes like that are easier to grasp next to something familiar.",
+        "Hard to picture, isn't it? A comparison usually helps.",
+        "It is one of those measurements that needs a yardstick.",
+        "The number alone doesn't do it justice.",
+        "Try asking how it compares with something you know."
+      ],
+      "approve": [
+        "Glad that helped. Ask me to compare it with something if you like.",
+        "Sizes are best in pairs. Name something to compare it with."
+      ]
+    },
+    "height": {
+      "surprise": [
+        "Heights are hard to judge from a number alone.",
+        "It helps to stack it against something you've seen.",
+        "Hard to picture from the ground, isn't it?",
+        "That figure means more next to another one. Name something to compare.",
+        "Heights like that are easier to feel than to read."
+      ],
+      "approve": [
+        "Glad that was useful. I can compare it with another height if you name one."
+      ]
+    },
+    "length": {
+      "surprise": [
+        "Lengths like that are easier to picture as a journey.",
+        "Hard to picture end to end, isn't it?",
+        "It means more next to something familiar."
+      ],
+      "approve": [
+        "Glad that helped. Name something and I'll compare the two."
+      ]
+    },
+    "depth": {
+      "surprise": [
+        "Depths are hard to imagine from the surface.",
+        "It is a long way down by any yardstick I have.",
+        "Hard to picture, isn't it? Try comparing it with a height."
+      ],
+      "approve": [
+        "Glad that was useful. Try comparing it with a mountain's height."
+      ]
+    },
+    "area": {
+      "surprise": [
+        "Areas are slippery. They mean more next to a place you know.",
+        "Hard to picture as a patch of ground, isn't it?",
+        "Try asking how it ranks against others of its kind."
+      ],
+      "approve": [
+        "Glad that helped. I can rank it against others I know of."
+      ]
+    },
+    "weight": {
+      "surprise": [
+        "Weights like that are hard to feel from a number.",
+        "It means more next to something you could lift, or couldn't.",
+        "Hard to picture on a scale, isn't it?"
+      ],
+      "approve": [
+        "Glad that was useful."
+      ]
+    },
+    "age": {
+      "surprise": [
+        "Spans of time like that are hard to feel.",
+        "It is hard to hold a stretch of time like that in mind.",
+        "Time on that scale never really sinks in.",
+        "It puts a human lifetime in perspective, one way or the other."
+      ],
+      "approve": [
+        "Time facts are good ones. Ask me when something happened if you like."
+      ]
+    },
+    "lifespan": {
+      "surprise": [
+        "Lifespans vary more than people expect.",
+        "It puts our own span in perspective, one way or the other."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "speed": {
+      "surprise": [
+        "Speeds are easier to feel as a distance covered in an hour.",
+        "Hard to picture, isn't it?",
+        "It means more next to something you've traveled in."
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    },
+    "temperature": {
+      "surprise": [
+        "Temperatures like that are outside everyday experience.",
+        "Hard to imagine, isn't it?",
+        "Nothing in a kitchen prepares you for that figure."
+      ],
+      "approve": [
+        "Glad that was useful."
+      ]
+    },
+    "population": {
+      "surprise": [
+        "Head counts like that are hard to picture as people.",
+        "It is hard to imagine that many individuals.",
+        "Numbers of people are easier to compare than to picture."
+      ],
+      "approve": [
+        "Glad that helped. I can compare it with another place."
+      ]
+    },
+    "date": {
+      "surprise": [
+        "Dates have a way of surprising people.",
+        "It puts other events in order, doesn't it?",
+        "Timelines are full of surprises like that."
+      ],
+      "approve": [
+        "Dates are handy anchors. Ask me about another event if you like."
+      ]
+    },
+    "place": {
+      "surprise": [
+        "Not where most people would guess, perhaps.",
+        "Geography is full of surprises.",
+        "It makes more sense on a map."
+      ],
+      "approve": [
+        "Glad that helped. I can tell you how far it is from somewhere else."
+      ]
+    },
+    "person": {
+      "surprise": [
+        "People are often surprised by who was behind it.",
+        "Credit doesn't always go where you'd expect.",
+        "Names like that deserve to be better known."
+      ],
+      "approve": [
+        "Glad that was interesting. I may know more about them."
+      ]
+    },
+    "reason": {
+      "surprise": [
+        "The reason is simpler than people expect.",
+        "It makes sense once you hear why, doesn't it?",
+        "Explanations like that are satisfying."
+      ],
+      "approve": [
+        "Glad that made sense. Ask why again if you want to go deeper."
+      ]
+    },
+    "elevation": {
+      "surprise": [
+        "That is high enough for the thin air to be felt.",
+        "Heights above sea level are hard to feel from a number."
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    }
+  },
+  "by_kind": {
+    "planet": {
+      "surprise": [
+        "Space is full of numbers like that.",
+        "Planets don't do small numbers.",
+        "The Solar System rarely fits everyday intuition.",
+        "That's space for you."
+      ],
+      "approve": [
+        "Space facts are good ones. Ask me to compare two planets."
+      ]
+    },
+    "star": {
+      "surprise": [
+        "Stars are on a scale of their own.",
+        "Nothing on Earth is a fair comparison.",
+        "That's the scale stars work at."
+      ],
+      "approve": [
+        "Glad you liked that. There's more on it if you want."
+      ]
+    },
+    "moon": {
+      "surprise": [
+        "Our nearest neighbor still has surprises.",
+        "It looks so close, and yet.",
+        "People rarely think about it in numbers."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "mountain": {
+      "surprise": [
+        "Mountains put numbers in perspective.",
+        "It is hard to judge a mountain from a figure.",
+        "Numbers never quite capture a mountain."
+      ],
+      "approve": [
+        "Glad that helped. I can compare it with another mountain."
+      ]
+    },
+    "country": {
+      "surprise": [
+        "Countries surprise people more than they expect.",
+        "Maps can be misleading about that.",
+        "Hard to tell from a map, isn't it?"
+      ],
+      "approve": [
+        "Glad that was useful. Ask how it ranks among other countries."
+      ]
+    },
+    "city": {
+      "surprise": [
+        "Cities are full of facts like that.",
+        "Not what most people would guess."
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    },
+    "animal": {
+      "surprise": [
+        "Nature doesn't hold back.",
+        "Animals are full of surprises.",
+        "The living world is stranger than it looks."
+      ],
+      "approve": [
+        "Animal facts are good ones. I may have another."
+      ]
+    },
+    "person": {
+      "surprise": [
+        "Remarkable life, wasn't it?",
+        "People like that are rare.",
+        "History has a few names like that."
+      ],
+      "approve": [
+        "Glad that was interesting. I may have more on them."
+      ]
+    },
+    "invention": {
+      "surprise": [
+        "Earlier or later than you thought, perhaps.",
+        "Inventions tend to be older than they feel.",
+        "Hard to imagine life before it."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "river": {
+      "surprise": [
+        "Rivers are longer stories than they look.",
+        "Hard to picture from one bank, isn't it?"
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    },
+    "trench": {
+      "surprise": [
+        "The deep sea is hard to imagine.",
+        "Few places are less like everyday life."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "tower": {
+      "surprise": [
+        "Buildings like that were bold for their time.",
+        "It still impresses, doesn't it?"
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    },
+    "structure": {
+      "surprise": [
+        "It is hard to imagine the work that went into it.",
+        "Scale like that took generations."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "painting": {
+      "surprise": [
+        "Famous works collect surprising facts.",
+        "There is always more to a painting than the picture."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "book": {
+      "surprise": [
+        "Books have longer histories than people think."
+      ],
+      "approve": [
+        "Glad that was interesting."
+      ]
+    },
+    "element": {
+      "surprise": [
+        "Chemistry is full of facts like that.",
+        "The elements rarely behave the way you'd guess."
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    },
+    "compound": {
+      "surprise": [
+        "Everyday stuff can be surprising up close.",
+        "Simple things often have odd properties."
+      ],
+      "approve": [
+        "Glad that helped."
+      ]
+    }
+  },
+  "general": {
+    "surprise": {
+      "neutral": [
+        "Pretty striking, isn't it?",
+        "It is a lot to take in.",
+        "It does sound unlikely at first.",
+        "Hard to believe, but that's what my files say.",
+        "That one catches most people off guard.",
+        "It takes a moment to sink in.",
+        "Numbers like that are hard to picture.",
+        "It is a striking figure.",
+        "Yes, it surprised me less only because it's written down.",
+        "It is one of those facts that sticks."
+      ],
+      "friendly": [
+        "I know, right?",
+        "Wild, isn't it?",
+        "Pretty striking, isn't it?",
+        "Right? It gets me every time it comes up.",
+        "Yep, it really is like that.",
+        "Hard to wrap your head around, isn't it?",
+        "It's a good one, that.",
+        "Told you it was worth asking!",
+        "That's the fun of looking things up.",
+        "Ha, I thought you'd like that one.",
+        "It does sound made up, but it's in my files.",
+        "Pretty striking, isn't it?"
+      ],
+      "brief": [
+        "It is.",
+        "Yes, really.",
+        "True, though.",
+        "It is."
+      ],
+      "formal": [
+        "It is remarkable.",
+        "It is a striking figure.",
+        "The figure is surprising, though it is what my records state.",
+        "It is noteworthy.",
+        "That is so."
+      ]
+    },
+    "approve": {
+      "neutral": [
+        "Glad you think so.",
+        "Good to hear.",
+        "I'm glad that was useful.",
+        "It is a good one.",
+        "Happy that helped.",
+        "Good. There is more where that came from.",
+        "I'm glad it was worth asking.",
+        "That's nice to hear."
+      ],
+      "friendly": [
+        "Glad you like it!",
+        "Good to hear!",
+        "Happy that hit the spot!",
+        "Nice, glad that helped!",
+        "It's a good one, isn't it?",
+        "Glad it was worth asking!",
+        "Great! Plenty more where that came from.",
+        "That makes two of us who find it interesting... well, one of us and a program.",
+        "Nice, glad you enjoyed that.",
+        "Thanks! I like the good ones too, in my rule-following way."
+      ],
+      "brief": [
+        "Good.",
+        "Glad.",
+        "Noted."
+      ],
+      "formal": [
+        "I am glad it is of interest.",
+        "I am pleased it was useful.",
+        "Very good.",
+        "I am glad to have been of help."
+      ]
+    },
+    "doubt": {
+      "neutral": [
+        "Yes, that's what my files say.",
+        "Yes, as far as my files go.",
+        "That is what I have on record.",
+        "It is what my notes say, and I can only go by those.",
+        "Yes. If it's wrong, the mistake is in my source.",
+        "I can only vouch for what was loaded into me, but yes."
+      ],
+      "friendly": [
+        "Yep, that's what I've got on file.",
+        "Really! That's what my notes say.",
+        "Honest! It's right there in my files.",
+        "I wouldn't make it up. It's what I was given.",
+        "Yes, really. I only repeat what's in my notes.",
+        "Cross my circuits, that's what it says."
+      ],
+      "brief": [
+        "Yes.",
+        "Yes, really.",
+        "So my files say."
+      ],
+      "formal": [
+        "That is what my records state.",
+        "Yes. I can only report what my records contain.",
+        "It is correct according to my sources."
+      ]
+    },
+    "laugh": {
+      "neutral": [
+        "Glad that landed.",
+        "Good to hear a laugh.",
+        "I'll take that as a win.",
+        "Happy to amuse."
+      ],
+      "friendly": [
+        "Ha! Glad that got a laugh.",
+        "Hehe, glad you enjoyed that.",
+        "I'll take it!",
+        "Laughing with me, I hope.",
+        "Good, I was going for that."
+      ],
+      "brief": [
+        "Ha.",
+        "Good."
+      ],
+      "formal": [
+        "I am glad it amused you.",
+        "I am pleased it raised a smile."
+      ]
+    },
+    "confused": {
+      "neutral": [
+        "Let me know which part was unclear and I'll put it another way.",
+        "Which part should I explain?",
+        "Sorry, that may not have been clear. What should I go over?",
+        "Tell me what didn't make sense and I'll try again."
+      ],
+      "friendly": [
+        "Sorry, I may have put that badly. Which bit lost you?",
+        "No worries. Which part should I explain?",
+        "Let's untangle it. What didn't make sense?",
+        "Fair! Tell me where I lost you."
+      ],
+      "brief": [
+        "Which part?",
+        "What was unclear?"
+      ],
+      "formal": [
+        "My apologies if that was unclear. Which part should I clarify?",
+        "Please tell me which part requires explanation."
+      ]
+    },
+    "agree": {
+      "neutral": [
+        "Good, we see it the same way.",
+        "Agreed.",
+        "Yes, that's how I have it too.",
+        "Glad that makes sense."
+      ],
+      "friendly": [
+        "Exactly!",
+        "Right? Same page.",
+        "Glad it makes sense!",
+        "That's it, yes."
+      ],
+      "brief": [
+        "Agreed.",
+        "Yes."
+      ],
+      "formal": [
+        "We are in agreement.",
+        "That is so."
+      ]
+    },
+    "disagree": {
+      "neutral": [
+        "Fair enough. I can only report what my files say.",
+        "You may be right. My files could be out of date.",
+        "I can't argue it, only repeat my source. What do you think is correct?",
+        "That's possible. Tell me what you'd expect and I'll check what I have."
+      ],
+      "friendly": [
+        "Fair! I only know what's in my notes. What did you expect instead?",
+        "Could be! My notes aren't perfect. What do you think?",
+        "You might be right. I just repeat what I was given."
+      ],
+      "brief": [
+        "Possibly. That's what my files say.",
+        "Maybe so."
+      ],
+      "formal": [
+        "That may be so. I can only report what my records state.",
+        "I acknowledge the doubt. My records may be incomplete."
+      ]
+    },
+    "sad": {
+      "neutral": [
+        "It is a sad one.",
+        "Yes, it's not a happy fact.",
+        "It is, and it's part of the record.",
+        "Some facts are hard ones."
+      ],
+      "friendly": [
+        "It is, yeah.",
+        "I know. Not a cheerful one.",
+        "Yeah, that one's a bit heavy.",
+        "It is sad. Want something lighter next?"
+      ],
+      "brief": [
+        "It is.",
+        "Yes."
+      ],
+      "formal": [
+        "It is a sorrowful matter.",
+        "It is a sombre fact."
+      ]
+    },
+    "bored": {
+      "neutral": [
+        "Fair enough. Would you like a different subject?",
+        "Understood. Ask me about something else.",
+        "Not every fact is a winner. What would interest you more?",
+        "All right. Want me to pick a random fact?"
+      ],
+      "friendly": [
+        "Ha, fair! Want something different?",
+        "Tough crowd! Want me to try a random fact?",
+        "Okay, not that one then. What are you into?",
+        "Fair enough! Pick a subject and I'll do better."
+      ],
+      "brief": [
+        "Another subject?",
+        "Fair."
+      ],
+      "formal": [
+        "Understood. Perhaps another subject would be of more interest.",
+        "As you wish. Please suggest another subject."
+      ]
+    }
+  },
+  "loss_facts": [
+    "death"
+  ],
+  "loss": {
+    "surprise": [
+      "It is a sad date in the record.",
+      "Yes. Dates like that are sobering to read.",
+      "It is a loss that is still remembered."
+    ],
+    "approve": [
+      "It is worth remembering.",
+      "It is a date worth knowing."
+    ],
+    "doubt": [
+      "Yes, that is the date I have on record.",
+      "That is what my records say."
+    ],
+    "laugh": [
+      "I'll keep to the facts on this one."
+    ],
+    "sad": [
+      "It is a sad one.",
+      "It is. The work outlasted the person, at least in my files.",
+      "Yes. It is a sad date."
+    ],
+    "bored": [
+      "Understood. Would you like a different subject?"
+    ]
+  }
+}

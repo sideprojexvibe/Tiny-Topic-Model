@@ -1,0 +1,20 @@
+{
+  "_about": "The tiny wording model. When 'on', multi-sentence answers (tell me about X, more) are written by the model from a plan that holds placeholders only. Every output is checked; if the check fails the templates are used instead, so the model can make an answer plainer but never wrong.",
+  "_command": "The program that runs the model. {prompt} is replaced by the plan followed by ' =>'. Paths are relative to the topic_model folder. The default expects a llama2.c folder next to topic_model.",
+  "on": false,
+  "command": [
+    "../llama2.c/run",
+    "../llama2.c/out/model.bin",
+    "-z",
+    "../llama2.c/data/tok1024.bin",
+    "-t",
+    "0.6",
+    "-n",
+    "300",
+    "-i",
+    "{prompt}"
+  ],
+  "tries": 2,
+  "max_items": 4,
+  "timeout_seconds": 30
+}

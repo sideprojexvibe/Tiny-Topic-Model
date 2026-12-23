@@ -1,0 +1,90 @@
+{
+  "_about": "How typing slips are read. A typed word the device does not know is compared with every word it listens for: the question words and rules in this folder, the unit names, and everything the loaded topics listen for (names, fact names, ask phrases, list names, judge words). The closest one wins when it is close enough and nothing else is as close. Short grammar words ('wat', 'teh') are too alike for this and are listed outright in grammar.json under 'misspellings'.",
+  "_limits": "How much may be wrong, by the length of the typed word: [from this many letters, this much]. One plain slip (a letter dropped, added or changed) costs 1. A word shorter than the first entry is never changed. Short words get less than 1 on purpose: 'paris' is one letter from 'parks' and 'planet' one from 'plant', and without a word list the device cannot tell a real word it does not know from a slip, so for short words only the cheap slips (swapped, doubled, wrong vowel, next key, same sound) are repaired.",
+  "limits": [
+    [
+      4,
+      0.9
+    ],
+    [
+      7,
+      1.0
+    ],
+    [
+      9,
+      2.0
+    ],
+    [
+      12,
+      3.0
+    ]
+  ],
+  "_short_words": "Words with fewer letters than this are repaired only when the letters are right but in the wrong order (hgih, lnog) or one is doubled. One wrong vowel turns too many short words into other real words (cone/come, went/want).",
+  "short_words": 5,
+  "_with_word_list": "language/words.txt holds correctly spelled English words, one per line, place names included. A typed word found in it is a real word and is never changed, even when it is one letter from a word the device listens for ('paris' stays 'paris', not 'parks'). The list that ships is small (the most common words). Put a full dictionary there, set 'word_list_complete' to true, and the bolder limits below are used, because anything missing from a full list is surely a slip.",
+  "word_list_complete": false,
+  "limits_with_word_list": [
+    [
+      4,
+      1.0
+    ],
+    [
+      9,
+      2.0
+    ],
+    [
+      12,
+      3.0
+    ]
+  ],
+  "_costs": "What each kind of slip costs. 'plain' is a wrong or extra letter. 'dropped' is a letter left out (captal), the most common slip of all. 'swap' is two letters in the wrong order (captial). 'double' is a letter typed twice or a double typed once (curency). 'vowel' is one vowel for another (kilomaters). 'near_key' is the key beside the right one (populatiin). 'sound' is a letter that sounds the same (kopenhagen). 'first_letter' is added when the first letter is wrong, which is rare.",
+  "costs": {
+    "plain": 1.0,
+    "dropped": 0.9,
+    "swap": 0.9,
+    "double": 0.5,
+    "vowel": 0.75,
+    "near_key": 0.8,
+    "sound": 0.6,
+    "first_letter": 0.5
+  },
+  "_margin": "The best match must beat the next different word by this much, or the typed word is left alone: a wrong repair is worse than none.",
+  "margin": 0.3,
+  "keyboard": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "vowels": "aeiouy",
+  "sounds": [
+    [
+      "c",
+      "k"
+    ],
+    [
+      "c",
+      "s"
+    ],
+    [
+      "s",
+      "z"
+    ],
+    [
+      "i",
+      "y"
+    ],
+    [
+      "g",
+      "j"
+    ],
+    [
+      "f",
+      "v"
+    ],
+    [
+      "m",
+      "n"
+    ]
+  ],
+  "_name_note": "When a repaired word is part of a name and a consonant was changed (not just a vowel or a doubled letter), the answer says so: 'I take that to mean Iceland.'"
+}

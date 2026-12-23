@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<style>
+  .h1 { font-size: 22px; font-weight: 700; fill: #1f2933; }
+  .sub { font-size: 13.5px; fill: #616e7c; }
+  .title { font-size: 16.5px; font-weight: 600; fill: #1f2933; }
+  .small { font-size: 12.5px; fill: #616e7c; }
+  .body { font-size: 13.5px; fill: #3e4c59; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #1f2933; }
+  .monob { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #1f2933; }
+  .ph { fill: #7c3aed; font-weight: 600; }
+  .fact { fill: #0f7b5f; font-weight: 600; }
+  .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  .note { font-size: 12.5px; fill: #616e7c; font-style: italic; }
+  .tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; }
+  .white { fill: #ffffff; }
+</style>
+</defs>
+<rect x="0" y="0" width="900" height="400" rx="18" fill="#f7f9fb"/>
+<text x="36" y="44" class="h1" text-anchor="start" >Where everything lives</text>
+<text x="36" y="67" class="sub" text-anchor="start" >Knowledge and language are plain files you can read. Only two small models sit in memory.</text>
+<rect x="30" y="88" width="556" height="286" rx="14" fill="#eef2f6" stroke="#d9e0e7" stroke-width="1"/>
+<rect x="46" y="100" width="78" height="22" rx="11" fill="#52606d"/>
+<text x="85.0" y="115.5" class="tag" text-anchor="middle" fill="#ffffff">FILES</text>
+<rect x="606" y="88" width="264" height="286" rx="14" fill="#f3efff" stroke="#ddd3fb" stroke-width="1"/>
+<rect x="622" y="100" width="54" height="22" rx="11" fill="#7c3aed"/>
+<text x="649.0" y="115.5" class="tag" text-anchor="middle" fill="#ffffff">RAM</text>
+<rect x="46" y="134" width="256" height="224" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="64" y="164" class="monob" text-anchor="start" >knowledge/</text>
+<text x="64" y="185" class="note" text-anchor="start" >what is true</text>
+<circle cx="69" cy="208" r="2.5" fill="#9aa4b2"/>
+<text x="80" y="212.5" class="body" text-anchor="start" >facts, dates, people, places</text>
+<circle cx="69" cy="230" r="2.5" fill="#9aa4b2"/>
+<text x="80" y="234.5" class="body" text-anchor="start" >finished sentences</text>
+<circle cx="69" cy="252" r="2.5" fill="#9aa4b2"/>
+<text x="80" y="256.5" class="body" text-anchor="start" >ways people ask</text>
+<circle cx="69" cy="274" r="2.5" fill="#9aa4b2"/>
+<text x="80" y="278.5" class="body" text-anchor="start" >follow-ons and reactions</text>
+<circle cx="69" cy="296" r="2.5" fill="#9aa4b2"/>
+<text x="80" y="300.5" class="body" text-anchor="start" >longer passages and lists</text>
+<rect x="64" y="322" width="150" height="22" rx="11" fill="#d9f2ea"/>
+<text x="139.0" y="337.5" class="tag" text-anchor="middle" fill="#0f7b5f">HOLDS FACTS: YES</text>
+<rect x="314" y="134" width="256" height="224" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="332" y="164" class="monob" text-anchor="start" >language/</text>
+<text x="332" y="185" class="note" text-anchor="start" >how to talk</text>
+<circle cx="337" cy="208" r="2.5" fill="#9aa4b2"/>
+<text x="348" y="212.5" class="body" text-anchor="start" >reading questions and typos</text>
+<circle cx="337" cy="230" r="2.5" fill="#9aa4b2"/>
+<text x="348" y="234.5" class="body" text-anchor="start" >follow-ups and “it”</text>
+<circle cx="337" cy="252" r="2.5" fill="#9aa4b2"/>
+<text x="348" y="256.5" class="body" text-anchor="start" >tone and personality</text>
+<circle cx="337" cy="274" r="2.5" fill="#9aa4b2"/>
+<text x="348" y="278.5" class="body" text-anchor="start" >templates and transitions</text>
+<circle cx="337" cy="296" r="2.5" fill="#9aa4b2"/>
+<text x="348" y="300.5" class="body" text-anchor="start" >units: metric or imperial</text>
+<rect x="332" y="322" width="136" height="22" rx="11" fill="#eef2f6"/>
+<text x="400.0" y="337.5" class="tag" text-anchor="middle" fill="#52606d">HOLDS FACTS: NO</text>
+<rect x="622" y="134" width="232" height="224" rx="12" fill="#ffffff" stroke="#e4e7eb" stroke-width="1"/>
+<text x="640" y="164" class="monob" text-anchor="start" >two tiny models</text>
+<text x="640" y="185" class="note" text-anchor="start" >the finishing touch</text>
+<circle cx="645" cy="208" r="2.5" fill="#9aa4b2"/>
+<text x="656" y="212.5" class="body" text-anchor="start" >reader: messy questions</text>
+<circle cx="645" cy="230" r="2.5" fill="#9aa4b2"/>
+<text x="656" y="234.5" class="body" text-anchor="start" >polisher: natural wording</text>
+<circle cx="645" cy="252" r="2.5" fill="#9aa4b2"/>
+<text x="656" y="256.5" class="body" text-anchor="start" >about 2 MB each</text>
+<circle cx="645" cy="274" r="2.5" fill="#9aa4b2"/>
+<text x="656" y="278.5" class="body" text-anchor="start" >trained once,</text>
+<circle cx="645" cy="296" r="2.5" fill="#9aa4b2"/>
+<text x="656" y="300.5" class="body" text-anchor="start" >for every set</text>
+<rect x="640" y="322" width="136" height="22" rx="11" fill="#eef2f6"/>
+<text x="708.0" y="337.5" class="tag" text-anchor="middle" fill="#52606d">HOLDS FACTS: NO</text>
+</svg>

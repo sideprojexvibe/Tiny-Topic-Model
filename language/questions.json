@@ -1,0 +1,851 @@
+{
+  "_about": "How a cleaned prompt is recognised: question shapes, verbs, comparison words, vague adjectives, pronouns and follow-up cues.",
+  "pronouns_strong": [
+    "it",
+    "its",
+    "they",
+    "them",
+    "their",
+    "he",
+    "she",
+    "his",
+    "her",
+    "him"
+  ],
+  "pronouns_weak": [
+    "this",
+    "that",
+    "these",
+    "those"
+  ],
+  "_pronouns": "Strong pronouns point back at the last subject talked about. Weak ones only do so when the sentence names no subject.",
+  "yesno_starters": [
+    "is",
+    "are",
+    "was",
+    "were",
+    "does",
+    "do",
+    "did",
+    "has",
+    "have",
+    "can",
+    "could",
+    "will",
+    "would",
+    "should"
+  ],
+  "split_before": [
+    "what",
+    "who",
+    "when",
+    "where",
+    "why",
+    "how",
+    "is",
+    "are",
+    "does",
+    "do",
+    "did",
+    "was",
+    "were"
+  ],
+  "_split_before": "A message is split into separate questions at 'and', 'also' or 'then' when one of these words follows.",
+  "how_rules": [
+    {
+      "match": "\\bhow (big|large|wide|huge)\\b|\\bsize\\b",
+      "classes": [
+        "size",
+        "width",
+        "height",
+        "length",
+        "area"
+      ],
+      "asked": "size"
+    },
+    {
+      "match": "\\bhow (tall|high)\\b|\\bheight\\b|\\baltitude\\b|\\belevation\\b|\\babove sea level\\b",
+      "classes": [
+        "height",
+        "elevation"
+      ],
+      "asked": "height"
+    },
+    {
+      "match": "\\bhow long (do|does|can|did).*\\blive\\b|\\blifespan\\b|\\blife expectancy\\b",
+      "classes": [
+        "lifespan"
+      ],
+      "asked": "lifespan"
+    },
+    {
+      "match": "\\bhow long (do|does|did|will).*\\btake\\b",
+      "classes": [
+        "duration_take"
+      ],
+      "asked": "duration"
+    },
+    {
+      "match": "\\bhow long\\b|\\blength\\b",
+      "classes": [
+        "length",
+        "duration_last",
+        "duration_take"
+      ],
+      "asked": "length"
+    },
+    {
+      "match": "\\bhow deep\\b|\\bdepth\\b",
+      "classes": [
+        "depth"
+      ],
+      "asked": "depth"
+    },
+    {
+      "match": "\\bhow heavy\\b|\\bweighs?\\b|\\bweight\\b|\\bmass\\b",
+      "classes": [
+        "weight"
+      ],
+      "asked": "weight"
+    },
+    {
+      "match": "\\bhow far\\b|\\bdistance\\b",
+      "classes": [
+        "distance"
+      ],
+      "asked": "distance"
+    },
+    {
+      "match": "\\bhow old\\b|\\bage\\b",
+      "classes": [
+        "age"
+      ],
+      "asked": "age"
+    },
+    {
+      "match": "\\bhow fast\\b|\\bspeed\\b",
+      "classes": [
+        "speed"
+      ],
+      "asked": "speed"
+    },
+    {
+      "match": "\\bhow (hot|cold|warm)\\b|\\btemperature\\b",
+      "classes": [
+        "temperature"
+      ],
+      "asked": "temperature"
+    },
+    {
+      "match": "\\bhow many people\\b|\\bpopulation\\b|\\binhabitants\\b",
+      "classes": [
+        "population"
+      ],
+      "asked": "population"
+    },
+    {
+      "match": "\\bhow much (is|are|does|do)\\b|\\bcosts?\\b|\\bprice\\b",
+      "classes": [
+        "price"
+      ],
+      "asked": "price"
+    },
+    {
+      "match": "\\barea\\b",
+      "classes": [
+        "area"
+      ],
+      "asked": "area"
+    }
+  ],
+  "_how_rules": "Checked in order. 'match' is a pattern on the cleaned question, 'classes' are the fact classes to try in order, 'asked' is the word used when the fact is missing.",
+  "material_phrases": [
+    "made of",
+    "made from",
+    "made out of",
+    "consist of",
+    "consists of",
+    "composed of",
+    "built from"
+  ],
+  "agent_verbs": {
+    "invented": "inventor",
+    "invent": "inventor",
+    "discovered": "discoverer",
+    "discover": "discoverer",
+    "wrote": "author",
+    "written": "author",
+    "write": "author",
+    "built": "builder",
+    "build": "builder",
+    "created": "creator",
+    "create": "creator",
+    "made": "creator",
+    "make": "creator",
+    "designed": "designer",
+    "design": "designer",
+    "founded": "founder",
+    "found": "founder",
+    "painted": "painter",
+    "paint": "painter",
+    "composed": "composer",
+    "compose": "composer",
+    "directed": "director",
+    "direct": "director"
+  },
+  "_agent_verbs": "Verb in the question -> which 'agents' fact to fetch.",
+  "agent_participles": {
+    "inventor": "invented",
+    "discoverer": "discovered",
+    "author": "written",
+    "builder": "built",
+    "creator": "created",
+    "designer": "designed",
+    "founder": "founded",
+    "painter": "painted",
+    "composer": "composed",
+    "director": "directed"
+  },
+  "date_verbs": {
+    "born": "birth",
+    "die": "death",
+    "died": "death",
+    "invented": "invented",
+    "invent": "invented",
+    "built": "built",
+    "build": "built",
+    "created": "created",
+    "made": "created",
+    "founded": "founded",
+    "discovered": "discovered",
+    "published": "published",
+    "released": "released",
+    "start": "started",
+    "started": "started",
+    "begin": "started",
+    "began": "started",
+    "end": "ended",
+    "ended": "ended"
+  },
+  "_date_verbs": "Verb in the question -> which 'dates' fact to fetch.",
+  "date_phrases": {
+    "birth": "{was|were} born",
+    "death": "died",
+    "invented": "{was|were} invented",
+    "built": "{was|were} built",
+    "created": "{was|were} created",
+    "founded": "{was|were} founded",
+    "discovered": "{was|were} discovered",
+    "published": "{was|were} published",
+    "released": "{was|were} released",
+    "started": "began",
+    "ended": "ended"
+  },
+  "compare_words": {
+    "bigger": [
+      "diameter",
+      "larger",
+      "smaller",
+      true
+    ],
+    "larger": [
+      "diameter",
+      "larger",
+      "smaller",
+      true
+    ],
+    "smaller": [
+      "diameter",
+      "larger",
+      "smaller",
+      false
+    ],
+    "taller": [
+      "height",
+      "taller",
+      "shorter",
+      true
+    ],
+    "higher": [
+      "height",
+      "taller",
+      "shorter",
+      true
+    ],
+    "shorter": [
+      "height",
+      "taller",
+      "shorter",
+      false
+    ],
+    "longer": [
+      "length",
+      "longer",
+      "shorter",
+      true
+    ],
+    "heavier": [
+      "weight",
+      "heavier",
+      "lighter",
+      true
+    ],
+    "lighter": [
+      "weight",
+      "heavier",
+      "lighter",
+      false
+    ],
+    "older": [
+      "age",
+      "older",
+      "younger",
+      true
+    ],
+    "younger": [
+      "age",
+      "older",
+      "younger",
+      false
+    ]
+  },
+  "_compare_words": "word -> [fact name, word when larger, word when smaller, does the word ask for the larger one]",
+  "topic_frames": [
+    "^how (?:does|do|would|did) (?:that|it|this|they) compare (?:to|with|against) ",
+    "^(?:is|are|was|were) (?:that|it|this|they) (?:a )?(?:part of|bigger than|smaller than|larger than|taller than|higher than|like|near|close to|in|on) ",
+    "^(?:what|how) about ",
+    "^(what|who|where|when|which) (is|are|was|were|did|does|do) ",
+    "^who (invented|discovered|wrote|built|created|made|designed|founded|painted|composed|directed) ",
+    "^how (big|large|wide|tall|high|long|deep|heavy|far|old|fast|hot|cold|warm|many|much)( is| are| was| were| do| does| did)? ",
+    "^(is|are|was|were) there (a |an |any |some )?",
+    "^(does|do|did) (it|they) have (a |an |any |some )?",
+    "^(is|are|was|were|does|do|did|can) "
+  ],
+  "_topic_frames": "Used only when nothing is known: these patterns are cut from the start so the leftover names the unknown topic.",
+  "gradable": {
+    "big": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "large": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "huge": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "enormous": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "giant": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "small": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "tiny": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "little": {
+      "classes": [
+        "size",
+        "height",
+        "length",
+        "width",
+        "area"
+      ],
+      "asked": "size"
+    },
+    "tall": {
+      "classes": [
+        "height"
+      ],
+      "asked": "height"
+    },
+    "high": {
+      "classes": [
+        "height"
+      ],
+      "asked": "height"
+    },
+    "short": {
+      "classes": [
+        "height"
+      ],
+      "asked": "height"
+    },
+    "low": {
+      "classes": [
+        "height"
+      ],
+      "asked": "height"
+    },
+    "long": {
+      "classes": [
+        "length",
+        "duration_last",
+        "lifespan"
+      ],
+      "asked": "length"
+    },
+    "deep": {
+      "classes": [
+        "depth"
+      ],
+      "asked": "depth"
+    },
+    "shallow": {
+      "classes": [
+        "depth"
+      ],
+      "asked": "depth"
+    },
+    "wide": {
+      "classes": [
+        "width",
+        "size"
+      ],
+      "asked": "width"
+    },
+    "narrow": {
+      "classes": [
+        "width",
+        "size"
+      ],
+      "asked": "width"
+    },
+    "old": {
+      "classes": [
+        "age"
+      ],
+      "asked": "age"
+    },
+    "young": {
+      "classes": [
+        "age"
+      ],
+      "asked": "age"
+    },
+    "ancient": {
+      "classes": [
+        "age"
+      ],
+      "asked": "age"
+    },
+    "new": {
+      "classes": [
+        "age"
+      ],
+      "asked": "age"
+    },
+    "heavy": {
+      "classes": [
+        "weight"
+      ],
+      "asked": "weight"
+    },
+    "light": {
+      "classes": [
+        "weight"
+      ],
+      "asked": "weight"
+    },
+    "massive": {
+      "classes": [
+        "weight"
+      ],
+      "asked": "weight"
+    },
+    "fast": {
+      "classes": [
+        "speed"
+      ],
+      "asked": "speed"
+    },
+    "slow": {
+      "classes": [
+        "speed"
+      ],
+      "asked": "speed"
+    },
+    "quick": {
+      "classes": [
+        "speed"
+      ],
+      "asked": "speed"
+    },
+    "far": {
+      "classes": [
+        "distance"
+      ],
+      "asked": "distance"
+    },
+    "close": {
+      "classes": [
+        "distance"
+      ],
+      "asked": "distance"
+    },
+    "near": {
+      "classes": [
+        "distance"
+      ],
+      "asked": "distance"
+    },
+    "distant": {
+      "classes": [
+        "distance"
+      ],
+      "asked": "distance"
+    },
+    "hot": {
+      "classes": [
+        "temperature"
+      ],
+      "asked": "temperature"
+    },
+    "cold": {
+      "classes": [
+        "temperature"
+      ],
+      "asked": "temperature"
+    },
+    "warm": {
+      "classes": [
+        "temperature"
+      ],
+      "asked": "temperature"
+    },
+    "cool": {
+      "classes": [
+        "temperature"
+      ],
+      "asked": "temperature"
+    },
+    "expensive": {
+      "classes": [
+        "price"
+      ],
+      "asked": "price"
+    },
+    "cheap": {
+      "classes": [
+        "price"
+      ],
+      "asked": "price"
+    },
+    "costly": {
+      "classes": [
+        "price"
+      ],
+      "asked": "price"
+    },
+    "populous": {
+      "classes": [
+        "population"
+      ],
+      "asked": "population"
+    },
+    "crowded": {
+      "classes": [
+        "population"
+      ],
+      "asked": "population"
+    }
+  },
+  "_gradable": "Adjectives with no fixed yes or no answer ('is the moon big'). Each one maps to the fact classes that measure it; the answer says it depends, gives the value and, when the topic has one, a comparison.",
+  "degree_words": [
+    "very",
+    "that",
+    "quite",
+    "pretty",
+    "too",
+    "away",
+    "enough",
+    "super",
+    "extremely",
+    "fairly",
+    "rather",
+    "considered"
+  ],
+  "followup_cue": "^(and|or|what about|how about|for example|for instance|such as|say|maybe|perhaps|compared (to|with)|versus|than)\\b",
+  "_followup": "A message that opens with one of these and then only names a subject repeats the previous question for that subject.",
+  "_prop_words": "Fact name -> [word when larger, word when smaller, superlative when largest, superlative when smallest].",
+  "prop_words": {
+    "diameter": [
+      "larger",
+      "smaller",
+      "largest",
+      "smallest"
+    ],
+    "area": [
+      "larger",
+      "smaller",
+      "largest",
+      "smallest"
+    ],
+    "height": [
+      "taller",
+      "shorter",
+      "tallest",
+      "shortest"
+    ],
+    "length": [
+      "longer",
+      "shorter",
+      "longest",
+      "shortest"
+    ],
+    "weight": [
+      "heavier",
+      "lighter",
+      "heaviest",
+      "lightest"
+    ],
+    "depth": [
+      "deeper",
+      "shallower",
+      "deepest",
+      "shallowest"
+    ],
+    "speed": [
+      "faster",
+      "slower",
+      "fastest",
+      "slowest"
+    ],
+    "age": [
+      "older",
+      "younger",
+      "oldest",
+      "youngest"
+    ],
+    "population": [
+      "more populous",
+      "less populous",
+      "most populous",
+      "least populous"
+    ],
+    "elevation": [
+      "higher",
+      "lower",
+      "highest",
+      "lowest"
+    ]
+  },
+  "_superlatives": "Superlative word -> the fact classes that measure it, and whether it asks for the largest or the smallest value.",
+  "superlatives": {
+    "biggest": [
+      [
+        "size",
+        "area",
+        "height",
+        "length",
+        "width"
+      ],
+      "max"
+    ],
+    "largest": [
+      [
+        "size",
+        "area",
+        "height",
+        "length",
+        "width"
+      ],
+      "max"
+    ],
+    "smallest": [
+      [
+        "size",
+        "area",
+        "height",
+        "length",
+        "width"
+      ],
+      "min"
+    ],
+    "tiniest": [
+      [
+        "size",
+        "area",
+        "height",
+        "length",
+        "width"
+      ],
+      "min"
+    ],
+    "tallest": [
+      [
+        "height"
+      ],
+      "max"
+    ],
+    "highest": [
+      [
+        "height",
+        "elevation"
+      ],
+      "max"
+    ],
+    "shortest": [
+      [
+        "height",
+        "length"
+      ],
+      "min"
+    ],
+    "lowest": [
+      [
+        "height",
+        "elevation"
+      ],
+      "min"
+    ],
+    "longest": [
+      [
+        "length"
+      ],
+      "max"
+    ],
+    "heaviest": [
+      [
+        "weight"
+      ],
+      "max"
+    ],
+    "lightest": [
+      [
+        "weight"
+      ],
+      "min"
+    ],
+    "deepest": [
+      [
+        "depth"
+      ],
+      "max"
+    ],
+    "fastest": [
+      [
+        "speed"
+      ],
+      "max"
+    ],
+    "slowest": [
+      [
+        "speed"
+      ],
+      "min"
+    ],
+    "widest": [
+      [
+        "width",
+        "size"
+      ],
+      "max"
+    ],
+    "most populous": [
+      [
+        "population"
+      ],
+      "max"
+    ],
+    "least populous": [
+      [
+        "population"
+      ],
+      "min"
+    ]
+  },
+  "gradable_small": [
+    "small",
+    "tiny",
+    "little",
+    "short",
+    "low",
+    "shallow",
+    "narrow",
+    "young",
+    "new",
+    "light",
+    "slow",
+    "close",
+    "near",
+    "cold",
+    "cool",
+    "cheap"
+  ],
+  "_compare_classes": "When two things do not share the fact a comparison word normally means, these fact classes are tried instead: countries have no diameter, so 'bigger' falls back to area.",
+  "compare_classes": {
+    "diameter": [
+      "size",
+      "area",
+      "height",
+      "length",
+      "width"
+    ],
+    "height": [
+      "height",
+      "length",
+      "elevation"
+    ],
+    "length": [
+      "length",
+      "height"
+    ],
+    "weight": [
+      "weight"
+    ],
+    "age": [
+      "age"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="682" viewBox="0 0 900 682" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<style>
+  .h1 { font-size: 22px; font-weight: 700; fill: #1f2933; }
+  .sub { font-size: 13.5px; fill: #616e7c; }
+  .title { font-size: 16.5px; font-weight: 600; fill: #1f2933; }
+  .small { font-size: 12.5px; fill: #616e7c; }
+  .body { font-size: 13.5px; fill: #3e4c59; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #1f2933; }
+  .monob { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #1f2933; }
+  .ph { fill: #7c3aed; font-weight: 600; }
+  .fact { fill: #0f7b5f; font-weight: 600; }
+  .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  .note { font-size: 12.5px; fill: #616e7c; font-style: italic; }
+  .tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; }
+  .white { fill: #ffffff; }
+</style>
+</defs>
+<rect x="0" y="0" width="900" height="682" rx="18" fill="#f7f9fb"/>
+<text x="36" y="44" class="h1" text-anchor="start" >Looking things up</text>
+<text x="36" y="67" class="sub" text-anchor="start" >Online, the device can fill a gap from Wikidata. It asks first, and keeps nothing unless you say so.</text>
+<rect x="586.5" y="92" width="253.5" height="42" rx="14" fill="#2563eb"/>
+<text x="604.5" y="118" class="body" text-anchor="start" fill="#ffffff" style="fill:#ffffff">is denmark bigger than the usa</text>
+<rect x="60" y="146" width="492.75" height="62" rx="14" fill="#ffffff" stroke="#e4e7eb"/>
+<text x="78" y="172" class="body" text-anchor="start" >I know Denmark pretty well, but that one's not in my notes yet.</text>
+<text x="78" y="192" class="body" text-anchor="start" >Do you want me to look it up?</text>
+<rect x="782.25" y="220" width="57.75" height="42" rx="14" fill="#2563eb"/>
+<text x="800.25" y="246" class="body" text-anchor="start" fill="#ffffff" style="fill:#ffffff">yes</text>
+<rect x="228.3" y="274" width="443.4" height="26" rx="13" fill="#fff4e5" stroke="#fcd9a8"/>
+<text x="450" y="291.5" class="mono" text-anchor="middle" style="font-size:12px" fill="#9a4a06">asks Wikidata one thing: the area of the United States</text>
+<rect x="60" y="316" width="463.75" height="62" rx="14" fill="#ffffff" stroke="#e4e7eb"/>
+<text x="78" y="342" class="body" text-anchor="start" >I had to look that one up. Actually, no. Denmark is smaller</text>
+<text x="78" y="362" class="body" text-anchor="start" >than the United States. Want me to memorize this?</text>
+<rect x="782.25" y="390" width="57.75" height="42" rx="14" fill="#2563eb"/>
+<text x="800.25" y="416" class="body" text-anchor="start" fill="#ffffff" style="fill:#ffffff">yes</text>
+<rect x="60" y="444" width="347.75" height="42" rx="14" fill="#ffffff" stroke="#e4e7eb"/>
+<text x="78" y="470" class="body" text-anchor="start" >What should I call the memorized knowledge?</text>
+<rect x="738.75" y="498" width="101.25" height="42" rx="14" fill="#2563eb"/>
+<text x="756.75" y="524" class="body" text-anchor="start" fill="#ffffff" style="fill:#ffffff">countries</text>
+<rect x="60" y="552" width="297.0" height="42" rx="14" fill="#ffffff" stroke="#e4e7eb"/>
+<text x="78" y="578" class="body" text-anchor="start" >Done! I've saved it under countries.</text>
+<rect x="96.94999999999999" y="606" width="706.1" height="26" rx="13" fill="#fff4e5" stroke="#fcd9a8"/>
+<text x="450" y="623.5" class="mono" text-anchor="middle" style="font-size:12px" fill="#9a4a06">lookups/united_states.topic  →  knowledge/countries.knowledge/countries_united_states.topic</text>
+<text x="36" y="662" class="note" text-anchor="start" >Only the name of the thing asked about is sent. A lookup that is not memorized is forgotten when the program closes.</text>
+</svg>

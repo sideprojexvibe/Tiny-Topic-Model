@@ -1,0 +1,457 @@
+# A specific topic: one subject, covered in depth.
+# It adds to the Mount Kilimanjaro entry that geography.topic already has (same id,
+# so the lines are merged) and links its own parts to it and to Tanzania.
+# Written from general knowledge and not checked against a source. Route lengths
+# and camp heights differ a little between sources.
+topic: kilimanjaro
+version: 1
+about: Mount Kilimanjaro: its cones, summit, glaciers, routes, camps, park and the people linked to it
+main: mount_kilimanjaro
+links: tanzania | africa | mount_everest
+uses: geo in
+
+[kinds]
+cone: cones | on
+peak: peaks | on
+route: routes | on
+glacier: glaciers
+camp: camps
+park: parks
+town: towns
+landmark: landmarks
+crater: craters
+airport: airports
+people: peoples
+
+[verbs]
+climb, climbed, summit, summited: climbed | was first climbed
+name, named: named | was named
+establish, established, set up: established | was established
+erupt, erupted: erupted | last erupted
+report, reported, see, saw: reported | was first reported
+
+# This topic's own way of answering. A trigger phrase calls one of its recipes;
+# a recipe lists what to say and in which order.
+[triggers]
+climbing, how to climb, how do i climb, can i climb, can you climb, trek, hike, hiking: climbing
+
+[recipe climbing]
+step: say ropes | opening
+step: say days, attempted | addition
+step: why hard | cause
+step: say zones, celsius | addition
+
+[entity mount_kilimanjaro]
+alias: kili | mt kilimanjaro | mount kili
+fact prominence: generic | 5,885 m
+date climbed: on 6 October 1889
+agent climbed: Hans Meyer and Ludwig Purtscheller
+date reported: in 1848
+agent reported: the German missionary Johannes Rebmann
+date erupted: about 360,000 years ago
+why snow, ice, glacier, glaciers, snowy: has ice near the equator | its summit is so high that the air there stays below freezing
+why hard, difficult, tough, dangerous: is hard to climb | the air at the summit holds only about half the oxygen found at sea level
+why famous, popular, known, special: is famous | it is the highest mountain in Africa and can be climbed without ropes
+why shrinking, melting, disappearing: is losing its ice | the air has become drier and warmer, so less snow falls and more ice is lost
+worded is: [SUBJECT] is a dormant volcano in Tanzania and the highest mountain in Africa. | [SUBJECT] is the highest mountain in Africa, a dormant volcano that stands alone in northern Tanzania.
+worded height: [SUBJECT] rises {5895 m} above sea level. | [SUBJECT] stands {5895 m} tall at its highest point, Uhuru Peak.
+worded date climbed: [SUBJECT] was first climbed on 6 October 1889.
+worded agent climbed: [SUBJECT] was first climbed by the German geographer Hans Meyer and the Austrian mountaineer Ludwig Purtscheller.
+worded place location: [SUBJECT] stands in northern Tanzania, close to the border with Kenya.
+worded why hard: [SUBJECT] is hard to climb because the air at the summit holds only about half the oxygen found at sea level. | [SUBJECT] is not a technical climb, but the thin air at the top makes it hard, and many people turn back.
+ask height: how high does it go | how high is the summit | height of the summit | how high up
+ask agent climbed: first person to climb | first people to climb | first to reach the top | first ascent
+ask why hard: dangerous | how hard | how difficult | is it hard | is it safe | risky
+judge high, tall, big, huge, massive / small, low, short: [SUBJECT] is very high, the highest mountain in Africa and the tallest in the world that stands alone and not in a range. | [SUBJECT] is huge, rising almost {5000 m} from the plains around it, so it fills the whole horizon. | [SUBJECT] is high enough that most climbers feel the thin air, yet about {3000 m} lower than Mount Everest.
+judge hard, difficult, tough, challenging / easy, simple: [SUBJECT] is hard, though not for the reason people expect, since it is a long walk with no rope work and the thin air is what stops people. | [SUBJECT] is tough enough that many who start do not reach the top, mostly because they climb too fast for their bodies to adjust.
+judge dangerous, risky / safe, harmless: [SUBJECT] is riskier than a walk-up mountain sounds, because altitude sickness can turn serious within hours. | [SUBJECT] is dangerous mainly to those who go up too fast, which is why the longer routes are the safer ones.
+judge cold, freezing, icy / hot, warm: [SUBJECT] is freezing at the top, with summit nights well below freezing, even though it stands close to the equator. | [SUBJECT] is cold enough near the summit to hold glaciers, while the forest at its foot is warm and wet.
+judge famous, popular, well known, busy, crowded / unknown, quiet, empty: [SUBJECT] is one of the most famous mountains on Earth and one of the most climbed high peaks. | [SUBJECT] is popular enough that the main routes feel busy in the dry seasons.
+judge old, ancient / young, new: [SUBJECT] is old in human terms and young for a mountain, since its volcanoes began to form a few million years ago. | [SUBJECT] is ancient next to anything people have built, though far younger than ranges such as the Alps.
+judge dormant, asleep, sleeping / active, erupting, extinct, dead: [SUBJECT] is dormant, which means it is quiet now but could erupt again, though nothing suggests it will soon. | [SUBJECT] is asleep, neither erupting nor dead, and gas still seeps from vents in the crater of Kibo.
+judge worth it, worth climbing, worth visiting, worth the trip, worth seeing / overrated, a waste of time: [SUBJECT] is worth it for most people who go, because you walk from rainforest to ice in under a week. | [SUBJECT] is worth seeing even from below, since on a clear morning it stands alone above the plains.
+more height: That makes it the highest point in Africa. | It is high enough to keep ice on top, even this close to the equator. | Most of that height can be walked, with no ropes needed.
+more is: It stands alone, so you can see it from a long way off on a clear day. | People come from all over the world to walk to the top.
+react surprise: It surprises most people that there is ice so close to the equator. | Hard to picture until you see it standing alone above the plains. | Yes, and you can walk all the way up without ropes. | Right? It is the tallest mountain on Earth that stands on its own, not in a range. | It is true: you pass from rainforest to ice on one trail. | Yes, and most of that ice has melted in the last hundred years. | It surprises a lot of people that it is a volcano, with a crater at the top. | I know. It rises about {4900 m} straight out of the plains.
+react approve: It is one of the great walks of the world. | Glad you like it. There is a lot more to say about the routes. | It is a favorite of mine too. Ask me about the three cones. | Nice, right? Few mountains let ordinary hikers get this high. | Glad you think so. The sunrise from the crater rim is what people remember. | It is quite a mountain. Want to hear how the first climb went? | Happy to hear it. The summit even has a name of its own, Uhuru Peak. | Good pick. There is a whole day of walking just through the rainforest.
+react doubt: Yes, {5895 m} is the surveyed height of the summit. | It is what the surveys say, and I have no reason to doubt them.
+react bored: Fair enough. Want to hear about the first climb instead? | No problem. Ask me about something else on the mountain.
+say: [SUBJECT] is the highest free-standing mountain in the world.
+say: [SUBJECT] is one of the Seven Summits, the highest mountains of each continent.
+say: [SUBJECT] is made up of three volcanic cones: Kibo, Mawenzi and Shira.
+say: [SUBJECT] rises about {4900 m} above the plains around it.
+say: [SUBJECT] can be climbed without ropes or technical climbing gear.
+say: [SUBJECT] takes a climber through five climate zones, from farmland to an arctic summit.
+say: [SUBJECT] has lost more than 80 percent of the ice that covered its summit in 1912.
+say: [SUBJECT] is attempted by tens of thousands of climbers every year.
+say: [SUBJECT] can drop below {-20 °C} at the summit at night.
+say: [SUBJECT] is home to giant groundsels, plants that grow only on its slopes.
+say: [SUBJECT] lies about {330 km} south of the equator.
+say: [SUBJECT] has a name whose origin is not known for certain.
+say: [SUBJECT] usually takes between five and nine days to climb.
+say analogy child: [SUBJECT] is like three old volcanoes stuck together, with snow on top even though it stands in a hot country.
+
+[entity kibo]
+name: Kibo
+alias: kibo | kibo cone
+kind: cone
+num: sg
+in: mount_kilimanjaro
+geo: -3.07 37.35
+compare: mawenzi
+is: a volcanic cone | is the highest of the three cones of Mount Kilimanjaro
+fact height: height | 5895 | m | approx
+fact crater width: width | 2.5 | km | approx
+date erupted: between 150,000 and 200,000 years ago
+say: [SUBJECT] is dormant, not extinct, so it could erupt again.
+say: [SUBJECT] still lets out volcanic gas from vents in its crater.
+say: [SUBJECT] carries all of the ice that is left on Mount Kilimanjaro.
+say: [SUBJECT] is the youngest of the three cones.
+
+[entity mawenzi]
+name: Mawenzi
+alias: mawenzi | mawenzi cone
+kind: cone
+num: sg
+in: mount_kilimanjaro
+geo: -3.09 37.45
+compare: kibo
+is: a volcanic cone | is the second highest of the three cones of Mount Kilimanjaro
+fact height: height | 5149 | m | approx
+say: [SUBJECT] is extinct and worn down into sharp rock spires.
+say: [SUBJECT] is the third highest peak in Africa.
+say: [SUBJECT] needs real rock climbing, unlike the walk up Kibo.
+say: [SUBJECT] has a highest point called Hans Meyer Peak.
+
+[entity shira]
+name: Shira
+alias: shira | shira cone | shira ridge
+kind: cone
+num: sg
+in: mount_kilimanjaro
+geo: -3.05 37.22
+compare: kibo
+is: a volcanic cone | is the oldest and lowest of the three cones of Mount Kilimanjaro
+fact height: height | 4005 | m | approx
+say: [SUBJECT] is extinct and collapsed long ago, leaving the wide Shira Plateau.
+say: [SUBJECT] lies on the western side of the mountain.
+
+[entity uhuru_peak]
+name: Uhuru Peak
+alias: uhuru peak | uhuru | the summit of kilimanjaro | kilimanjaro summit
+misspelled: ohuru | huru peak | oohooroo | uhuhu peak
+kind: peak
+num: sg
+in: kibo
+geo: -3.076 37.353
+is: the summit of Mount Kilimanjaro | is the highest point in Africa
+fact height: height | 5895 | m | approx
+date named: in 1961
+why named, called, name, uhuru: is called Uhuru | uhuru is the Swahili word for freedom, chosen when Tanganyika became independent
+say: [SUBJECT] takes its name from the Swahili word for freedom.
+say: [SUBJECT] was earlier called Kaiser Wilhelm Peak by Hans Meyer.
+say: [SUBJECT] sits on the southern rim of the crater of Kibo.
+
+[entity stella_point]
+name: Stella Point
+alias: stella point
+kind: landmark
+num: sg
+in: kibo
+is: a point on the crater rim of Kibo | is where several routes reach the rim
+fact elevation: elevation | 5756 | m | approx
+say: [SUBJECT] is about an hour's walk below Uhuru Peak.
+
+[entity gilmans_point]
+name: Gilman's Point
+alias: gilman's point | gilmans point | gilman point
+kind: landmark
+num: sg
+in: kibo
+is: a point on the crater rim of Kibo | is where the Marangu and Rongai routes reach the rim
+fact elevation: elevation | 5685 | m | approx
+
+[entity reusch_crater]
+name: the Reusch Crater
+alias: the reusch crater | reusch crater | kibo crater
+kind: crater
+num: sg
+in: kibo
+is: the inner crater of Kibo | holds the Ash Pit at its center
+say: [SUBJECT] still gives off sulphur gas.
+say: [SUBJECT] is named after Gustav Reusch, a missionary who climbed the mountain many times.
+
+[entity furtwangler_glacier]
+name: the Furtwängler Glacier
+alias: the furtwangler glacier | furtwangler glacier | furtwängler glacier | furtwangler
+kind: glacier
+num: sg
+in: kibo
+is: a small glacier near the summit of Kibo | is a remnant of the ice cap that once covered the summit
+say: [SUBJECT] is named after Walter Furtwängler, who reached the summit in 1912.
+say: [SUBJECT] has been shrinking for as long as it has been measured.
+
+[entity rebmann_glacier]
+name: the Rebmann Glacier
+alias: the rebmann glacier | rebmann glacier
+kind: glacier
+num: sg
+in: kibo
+is: a glacier on the southern side of Kibo | is named after Johannes Rebmann
+
+[entity northern_icefield]
+name: the Northern Icefield
+alias: the northern icefield | northern icefield | northern ice field
+kind: glacier
+num: sg
+in: kibo
+is: an ice field near the summit of Kibo | is the largest body of ice left on Mount Kilimanjaro
+
+[entity marangu_route]
+name: the Marangu route
+alias: the marangu route | marangu route | marangu | coca cola route | the coca cola route
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | approaches the summit from the south-east
+fact length: length | 72 | km | approx
+fact climbing time: duration_take | 5 | days | approx
+say: [SUBJECT] is the only route with sleeping huts instead of tents.
+say: [SUBJECT] is nicknamed the Coca-Cola route.
+say: [SUBJECT] is the oldest established route on the mountain.
+say: [SUBJECT] uses the same path for going up and coming down.
+
+[entity machame_route]
+name: the Machame route
+alias: the machame route | machame route | machame | whiskey route | the whiskey route
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | approaches the summit from the south-west
+fact length: length | 62 | km | approx
+fact climbing time: duration_take | 6 | days | approx
+say: [SUBJECT] is nicknamed the Whiskey route.
+say: [SUBJECT] is the most popular route on the mountain.
+say: [SUBJECT] crosses the Barranco Wall on the way to the summit.
+
+[entity lemosho_route]
+name: the Lemosho route
+alias: the lemosho route | lemosho route | lemosho
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | starts in the west and crosses the Shira Plateau
+fact length: length | 70 | km | approx
+fact climbing time: duration_take | 7 | days | approx
+say: [SUBJECT] gives the body more time to get used to the height than the shorter routes.
+say: [SUBJECT] joins the Machame route before the Barranco Wall.
+
+[entity rongai_route]
+name: the Rongai route
+alias: the rongai route | rongai route | rongai
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | is the only route that approaches from the north
+fact length: length | 73 | km | approx
+fact climbing time: duration_take | 6 | days | approx
+say: [SUBJECT] starts close to the border with Kenya.
+say: [SUBJECT] is drier than the southern routes.
+
+[entity umbwe_route]
+name: the Umbwe route
+alias: the umbwe route | umbwe route | umbwe
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | is the steepest and most direct way up
+fact length: length | 53 | km | approx
+fact climbing time: duration_take | 6 | days | approx
+say: [SUBJECT] gains height so fast that it is seen as the hardest of the main routes.
+
+[entity northern_circuit]
+name: the Northern Circuit
+alias: the northern circuit | northern circuit | northern circuit route
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a climbing route on Mount Kilimanjaro | circles the quiet northern slopes before the summit
+fact length: length | 98 | km | approx
+fact climbing time: duration_take | 9 | days | approx
+say: [SUBJECT] is the longest route on the mountain.
+
+[entity mweka_route]
+name: the Mweka route
+alias: the mweka route | mweka route | mweka
+kind: route
+num: sg
+in: mount_kilimanjaro
+is: a route on the southern side of Mount Kilimanjaro | is used only for coming down
+
+[entity barranco_wall]
+name: the Barranco Wall
+alias: the barranco wall | barranco wall | barranco
+kind: landmark
+num: sg
+in: mount_kilimanjaro
+is: a steep rock face on the southern side of Kibo | is climbed with hands and feet but without ropes
+fact height: height | 257 | m | approx
+
+[entity lava_tower]
+name: the Lava Tower
+alias: the lava tower | lava tower
+kind: landmark
+num: sg
+in: mount_kilimanjaro
+is: a tower of volcanic rock | stands on the western side of Kibo
+fact elevation: elevation | 4600 | m | approx
+say: [SUBJECT] is used by climbers to get used to the height before sleeping lower down.
+
+[entity barafu_camp]
+name: Barafu Camp
+alias: barafu camp | barafu
+kind: camp
+num: sg
+in: mount_kilimanjaro
+is: a camp on Mount Kilimanjaro | is the last camp before the summit on the Machame and Lemosho routes
+fact elevation: elevation | 4673 | m | approx
+say: [SUBJECT] takes its name from the Swahili word for ice.
+say: [SUBJECT] is where most climbers start for the summit around midnight.
+
+[entity kilimanjaro_national_park]
+name: Kilimanjaro National Park
+alias: kilimanjaro national park | kilimanjaro park | the national park
+kind: park
+num: sg
+in: tanzania
+is: a national park in Tanzania | protects Mount Kilimanjaro and the forest around it
+fact area: area | 1688 | km2 | approx
+date established: in 1973
+say: [SUBJECT] became a World Heritage Site in 1987.
+say: [SUBJECT] charges fees that every climber has to pay.
+say: [SUBJECT] only lets people climb with a licensed guide.
+
+[entity moshi]
+name: Moshi
+alias: moshi
+kind: town
+num: sg
+geo: -3.35 37.34
+in: tanzania
+is: a town in northern Tanzania | lies at the southern foot of Mount Kilimanjaro
+say: [SUBJECT] is where most climbs of Mount Kilimanjaro are organized.
+say: [SUBJECT] is surrounded by coffee farms.
+
+[entity kilimanjaro_airport]
+name: Kilimanjaro International Airport
+alias: kilimanjaro international airport | kilimanjaro airport
+kind: airport
+num: sg
+geo: -3.43 37.07
+in: tanzania
+is: an airport in northern Tanzania | lies between the towns of Moshi and Arusha
+
+[entity chagga]
+name: the Chagga
+alias: the chagga | chagga | chagga people | the chagga people
+kind: people
+num: pl
+in: tanzania
+is: a Bantu-speaking people of Tanzania | live on the southern and eastern slopes of Mount Kilimanjaro
+say: [SUBJECT] grow coffee and bananas on the lower slopes.
+say: [SUBJECT] provide many of the guides and porters on the mountain.
+
+[entity hans_meyer]
+name: Hans Meyer
+alias: hans meyer | meyer
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: a German geographer
+known: making the first recorded ascent of Mount Kilimanjaro in 1889
+date birth: on 22 March 1858
+date death: on 5 July 1929
+place birthplace: in Hildburghausen, Germany
+say: [SUBJECT] reached the summit on his third attempt.
+say: [SUBJECT] climbed with the Austrian mountaineer Ludwig Purtscheller.
+
+[entity ludwig_purtscheller]
+name: Ludwig Purtscheller
+alias: ludwig purtscheller | purtscheller
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: an Austrian mountaineer
+known: making the first recorded ascent of Mount Kilimanjaro with Hans Meyer
+date birth: on 6 October 1849
+date death: in 1900
+place birthplace: in Innsbruck, Austria
+say: [SUBJECT] reached the summit of Mount Kilimanjaro on his fortieth birthday.
+
+[entity johannes_rebmann]
+name: Johannes Rebmann
+alias: johannes rebmann | rebmann
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: a German missionary
+known: being the first European to report seeing Mount Kilimanjaro, in 1848
+date birth: in 1820
+date death: in 1876
+say: [SUBJECT] reported snow on the mountain, and many people in Europe did not believe him.
+
+[entity yohani_lauwo]
+name: Yohani Kinyala Lauwo
+alias: yohani kinyala lauwo | yohani lauwo | lauwo
+kind: person
+num: sg
+tense: past
+pronoun: he
+is: a Chagga guide
+known: guiding Hans Meyer and Ludwig Purtscheller on the first recorded ascent of Mount Kilimanjaro
+
+[entity karl_egloff]
+name: Karl Egloff
+alias: karl egloff | egloff
+kind: person
+num: sg
+pronoun: he
+is: a mountain runner from Ecuador
+known: running up and down Mount Kilimanjaro in 6 hours and 42 minutes in 2014
+
+[list kilimanjaro_cones]
+name: cones of Mount Kilimanjaro
+of: mount_kilimanjaro
+alias: cones of mount kilimanjaro | cones of kilimanjaro | kilimanjaro cones | volcanic cones | cones
+items: Kibo | Mawenzi | Shira
+
+[list kilimanjaro_routes]
+name: main routes on Mount Kilimanjaro
+of: mount_kilimanjaro
+alias: routes on mount kilimanjaro | routes on kilimanjaro | routes up kilimanjaro | kilimanjaro routes | climbing routes | routes
+items: Marangu | Machame | Lemosho | Rongai | Umbwe | Shira | the Northern Circuit
+
+[list kilimanjaro_zones]
+name: climate zones of Mount Kilimanjaro
+of: mount_kilimanjaro
+alias: climate zones of mount kilimanjaro | climate zones of kilimanjaro | climate zones on kilimanjaro | kilimanjaro climate zones | climate zones | zones of kilimanjaro
+items: farmland | rainforest | heath and moorland | alpine desert | the arctic summit zone
+
+# Paragraphs written ahead of time for questions no single fact answers.
+[passage packing]
+of: mount_kilimanjaro
+ask: what should i pack | what to pack | what do i need | what gear | what equipment | what clothes | what to bring | packing list
+text: Pack for four seasons in one week. You start in warm rainforest and finish in arctic cold, so layers matter more than any single item: a thermal base layer, a fleece, a down jacket and a waterproof shell. Add broken-in boots, a warm sleeping bag, a headlamp for the summit night, and sun protection, because the sun is fierce at that height.
+
+[passage best_time]
+of: mount_kilimanjaro
+ask: best time to climb | when should i go | when to go | when to climb | best month | best season | which month
+text: Most people climb in the two dry seasons: January to early March, and June to October. The long rains in April and May make the paths muddy and the views poor. January to March is colder and quieter, while June to October is the busiest time on the mountain.
+
+[passage altitude]
+of: mount_kilimanjaro
+ask: altitude sickness | how do i prepare | how to prepare | how do i avoid getting sick | acclimatise | acclimatize | tips for climbing | advice for climbing
+text: The height is what stops people, not the walking. Choose a route of seven days or more, because the extra days let your body adjust. Walk slowly from the first day, drink plenty of water, and tell your guide at once if you get a bad headache or feel sick, because going down is the only real cure.
